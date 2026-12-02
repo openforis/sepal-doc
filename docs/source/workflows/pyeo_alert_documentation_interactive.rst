@@ -25,6 +25,22 @@ Methodology
 Interactive Workflow Overview
 -----------------------------
 
+.. raw:: html
+
+   <style>
+   a.sd-btn[href*="#pyeo-step-"] {
+       background-color: #BCE5F5 !important;
+       color: #173B51 !important;
+       border: 1px solid #87C5DD !important;
+   }
+
+   a.sd-btn[href*="#pyeo-step-"]:hover {
+       background-color: #9DD5EB !important;
+       color: #173B51 !important;
+       border-color: #69B5D3 !important;
+   }
+   </style>
+
 Click on a workflow stage to view its instructions,
 screenshots, parameters and expected outputs.
 
@@ -46,29 +62,25 @@ screenshots, parameters and expected outputs.
          Preparation guide
 
       .. button-ref:: pyeo-step-1-1
-         :color: primary
-         :outline:
+         :color: info
          :expand:
 
          1.1 Define study area
 
       .. button-ref:: pyeo-step-1-2
          :color: primary
-         :outline:
          :expand:
 
          1.2 Create a recipe
 
       .. button-ref:: pyeo-step-1-3
          :color: primary
-         :outline:
          :expand:
 
          1.3 Organise recipes
 
       .. button-ref:: pyeo-step-1-4
          :color: primary
-         :outline:
          :expand:
 
          1.4 Select project
@@ -76,7 +88,7 @@ screenshots, parameters and expected outputs.
 
 
    
-   .. grid-item-card:: :octicon:`image;1.3em` 2. Mosaic
+   .. grid-item-card:: :octicon:`image;1.3em` 2. Mosaic Recipe
       :class-card: sd-bg-light sd-border-info sd-rounded-3
       :class-header: sd-bg-info sd-text-white sd-text-start
       :class-body: sd-p-2 sd-text-start
@@ -91,28 +103,24 @@ screenshots, parameters and expected outputs.
 
       .. button-ref:: pyeo-step-2-1
          :color: primary
-         :outline:
          :expand:
 
          2.1 Select AOI
 
       .. button-ref:: pyeo-step-2-2
          :color: primary
-         :outline:
          :expand:
 
          2.2 Baseline dates
 
       .. button-ref:: pyeo-step-2-3
          :color: primary
-         :outline:
          :expand:
 
          2.3 Imagery source
 
       .. button-ref:: pyeo-step-2-4
          :color: primary
-         :outline:
          :expand:
 
          2.4 Cloud masking
@@ -121,7 +129,7 @@ screenshots, parameters and expected outputs.
 
 
    
-   .. grid-item-card:: :octicon:`apps;1.3em` 3. Classification
+   .. grid-item-card:: :octicon:`apps;1.3em` 3. Classification Recipe
       :class-card: sd-bg-light sd-border-info sd-rounded-3
       :class-header: sd-bg-info sd-text-white sd-text-start
       :class-body: sd-p-2 sd-text-start
@@ -135,49 +143,42 @@ screenshots, parameters and expected outputs.
 
       .. button-ref:: pyeo-step-3-1
          :color: primary
-         :outline:
          :expand:
 
          3.1 Select images
 
       .. button-ref:: pyeo-step-3-2
          :color: primary
-         :outline:
          :expand:
 
          3.2 Define classes
 
       .. button-ref:: pyeo-step-3-3
          :color: primary
-         :outline:
          :expand:
 
          3.3 Training data
 
       .. button-ref:: pyeo-step-3-4
          :color: primary
-         :outline:
          :expand:
 
          3.4 Configure classifier
 
       .. button-ref:: pyeo-step-3-5
          :color: primary
-         :outline:
          :expand:
 
          3.5 Review map
 
       .. button-ref:: pyeo-step-3-6
          :color: primary
-         :outline:
          :expand:
 
          3.6 Inspect points
 
       .. button-ref:: pyeo-step-3-7
          :color: primary
-         :outline:
          :expand:
 
          3.7 Confirm classes
@@ -186,7 +187,7 @@ screenshots, parameters and expected outputs.
 
 
    
-   .. grid-item-card:: :octicon:`bell;1.3em` 4. PyEO Alerts
+   .. grid-item-card:: :octicon:`bell;1.3em` 4. PyEO Alerts Recipe
       :class-card: sd-bg-light sd-border-info sd-rounded-3
       :class-header: sd-bg-info sd-text-white sd-text-start
       :class-body: sd-p-2 sd-text-start
@@ -200,42 +201,36 @@ screenshots, parameters and expected outputs.
 
       .. button-ref:: pyeo-step-4-1
          :color: primary
-         :outline:
          :expand:
 
          4.1 Create recipe
 
       .. button-ref:: pyeo-step-4-2
          :color: primary
-         :outline:
          :expand:
 
          4.2 Baseline map
 
       .. button-ref:: pyeo-step-4-3
          :color: primary
-         :outline:
          :expand:
 
          4.3 Monitoring periods
 
       .. button-ref:: pyeo-step-4-4
          :color: primary
-         :outline:
          :expand:
 
          4.4 Monitoring dates
 
       .. button-ref:: pyeo-step-4-5
          :color: primary
-         :outline:
          :expand:
 
          4.5 Pre-processing
 
       .. button-ref:: pyeo-step-4-6
          :color: primary
-         :outline:
          :expand:
 
          4.6 Detection rules
@@ -245,42 +240,36 @@ screenshots, parameters and expected outputs.
 
          .. button-ref:: pyeo-step-4-7
             :color: primary
-            :outline:
             :expand:
 
             4.7 Class transitions
 
          .. button-ref:: pyeo-step-4-8
             :color: primary
-            :outline:
             :expand:
 
             4.8 Detection layers
 
          .. button-ref:: pyeo-step-4-9
             :color: primary
-            :outline:
             :expand:
 
             4.9 Compare locations
 
          .. button-ref:: pyeo-step-4-10
             :color: primary
-            :outline:
             :expand:
 
             4.10 Report layers
 
          .. button-ref:: pyeo-step-4-11
             :color: primary
-            :outline:
             :expand:
 
             4.11 Select bands
 
          .. button-ref:: pyeo-step-4-12
             :color: primary
-            :outline:
             :expand:
 
             4.12 Export alerts
@@ -289,7 +278,7 @@ screenshots, parameters and expected outputs.
 
 
    
-   .. grid-item-card:: :octicon:`checklist;1.3em` 5. Validation
+   .. grid-item-card:: :octicon:`checklist;1.3em` 5. Validation Tool
       :class-card: sd-bg-light sd-border-info sd-rounded-3
       :class-header: sd-bg-info sd-text-white sd-text-start
       :class-body: sd-p-2 sd-text-start
@@ -304,35 +293,30 @@ screenshots, parameters and expected outputs.
 
       .. button-ref:: pyeo-step-5-1
          :color: primary
-         :outline:
          :expand:
 
          5.1 Launch application
 
       .. button-ref:: pyeo-step-5-2
          :color: primary
-         :outline:
          :expand:
 
          5.2 Select AOI
 
       .. button-ref:: pyeo-step-5-3
          :color: primary
-         :outline:
          :expand:
 
          5.3 Configure alerts
 
       .. button-ref:: pyeo-step-5-4
          :color: primary
-         :outline:
          :expand:
 
          5.4 Reference layers
 
       .. button-ref:: pyeo-step-5-5
          :color: primary
-         :outline:
          :expand:
 
          5.5 Validation period
@@ -342,74 +326,63 @@ screenshots, parameters and expected outputs.
 
          .. button-ref:: pyeo-step-5-6
             :color: primary
-            :outline:
             :expand:
 
             5.6 Download data
 
          .. button-ref:: pyeo-step-5-7
             :color: primary
-            :outline:
             :expand:
 
             5.7 Vectorize alerts
 
          .. button-ref:: pyeo-step-5-8
             :color: primary
-            :outline:
             :expand:
 
             5.8 Questionnaire
 
          .. button-ref:: pyeo-step-5-9
             :color: primary
-            :outline:
             :expand:
 
             5.9 Start evaluation
 
          .. button-ref:: pyeo-step-5-10
             :color: primary
-            :outline:
             :expand:
 
             5.10 Review first alert
 
          .. button-ref:: pyeo-step-5-11
             :color: primary
-            :outline:
             :expand:
 
             5.11 Save verdict
 
          .. button-ref:: pyeo-step-5-12
             :color: primary
-            :outline:
             :expand:
 
             5.12 Export products
 
          .. button-ref:: pyeo-step-5-13
             :color: primary
-            :outline:
             :expand:
 
             5.13 Review remaining alerts
 
          .. button-ref:: pyeo-step-5-14
             :color: primary
-            :outline:
             :expand:
 
             5.14 Validation summary
 
          .. button-ref:: pyeo-step-5-15
             :color: primary
-            :outline:
             :expand:
 
             5.15 Export results
-
 
 .. grid:: 1 2 3 5
    :gutter: 1
@@ -421,11 +394,11 @@ screenshots, parameters and expected outputs.
       **OUTPUT**
 
       .. image:: /_images/workflows/pyeo_alerts/output_preparation.png
-         :height: 50px
+         :height: 65px
          :align: center
-         :alt: Satellite monitoring illustration
+         :alt: Study area and monitoring illustration
 
-      Study area, AOI and monitoring setup configured
+      Objective, AOI and periods of interest defined.
 
    .. grid-item-card::
       :class-card: sd-bg-light
@@ -434,7 +407,7 @@ screenshots, parameters and expected outputs.
       **OUTPUT**
 
       .. image:: /_images/workflows/pyeo_alerts/output_mosaic.png
-         :height: 50px
+         :height: 65px
          :align: center
          :alt: Baseline mosaic illustration
 
@@ -447,11 +420,11 @@ screenshots, parameters and expected outputs.
       **OUTPUT**
 
       .. image:: /_images/workflows/pyeo_alerts/output_classification.png
-         :height: 50px
+         :height: 65px
          :align: center
-         :alt: Land-cover classes illustration
+         :alt: Land-cover classification illustration
 
-      Baseline land-cover map
+      Baseline landcover map
 
    .. grid-item-card::
       :class-card: sd-bg-light
@@ -460,7 +433,7 @@ screenshots, parameters and expected outputs.
       **OUTPUT**
 
       .. image:: /_images/workflows/pyeo_alerts/output_alerts.png
-         :height: 50px
+         :height: 65px
          :align: center
          :alt: Forest disturbance alert illustration
 
@@ -473,13 +446,12 @@ screenshots, parameters and expected outputs.
       **OUTPUT**
 
       .. image:: /_images/workflows/pyeo_alerts/output_validation.png
-         :height: 50px
+         :height: 65px
          :align: center
          :alt: Validation metrics illustration
 
-      Validated alerts and accuracy metrics
-
-
+      Validated alerts and accuracy metrics.
+      
 Complete the workflow in five stages:
 
 1. **Preparation:** define the area of interest (AOI), land-cover classes, baseline and monitoring periods, and imagery sources.
@@ -521,8 +493,12 @@ parameters are available before starting the PyEO workflow.
 
 .. _pyeo-step-1-1:
 
-.. dropdown:: 1.1 Define the study area and monitoring parameters
+1.1 Define the study area and monitoring parameters
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
    :open:
+
 
    **Objective:** Establish the study area, input datasets and
    monitoring configuration.
@@ -578,7 +554,11 @@ parameters are available before starting the PyEO workflow.
       monitoring objectives.
 
 .. _pyeo-step-1-2:
-.. dropdown:: 1.2 Create a recipe in SEPAL
+
+1.2 Create a recipe in SEPAL
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Access the processing recipes required for the
    PyEO forest alerts workflow.
@@ -602,7 +582,11 @@ parameters are available before starting the PyEO workflow.
       Creating a new processing recipe in the SEPAL interface.
 
 .. _pyeo-step-1-3:
-.. dropdown:: 1.3 Organise recipes into a project
+
+1.3 Organise recipes into a project
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Organise the processing recipes associated with
    a particular study area within a single project.
@@ -626,7 +610,11 @@ parameters are available before starting the PyEO workflow.
 
 
 .. _pyeo-step-1-4:
-.. dropdown:: 1.4 Select the study area project
+
+1.4 Select the study area project
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    1. Open the Projects list.
    2. Select the relevant project.
@@ -671,8 +659,12 @@ settings.
 
 .. _pyeo-step-2-1:
 
-.. dropdown:: 2.1 Select the Area of Interest (AOI)
+2.1 Select the Area of Interest (AOI)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
    :open:
+   
 
    **Objective:** Define the geographical area for
    generating the baseline optical mosaic.
@@ -698,7 +690,10 @@ settings.
 
 .. _pyeo-step-2-2:
 
-.. dropdown:: 2.2 Select the Baseline Dates
+2.2 Select the Baseline Dates
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Define the reference period for
    creating the baseline optical mosaic.
@@ -724,7 +719,10 @@ settings.
 
 .. _pyeo-step-2-3:
 
-.. dropdown:: 2.3 Choose the Imagery Source
+2.3 Choose the Imagery Source
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Select the satellite imagery used
    to construct the baseline mosaic.
@@ -751,7 +749,10 @@ settings.
 
 .. _pyeo-step-2-4:
 
-.. dropdown:: 2.4 Set Corrections and Cloud Masking
+2.4 Set Corrections and Cloud Masking
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Configure imagery corrections,
    cloud masking and compositing.
@@ -819,8 +820,12 @@ potential land-cover changes during the monitoring period.
 
 .. _pyeo-step-3-1:
 
-.. dropdown:: 3.1 Select the images to classify
+3.1 Select the images to classify
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
    :open:
+   
 
    **Objective:** Select the baseline imagery required for
    supervised land-cover classification.
@@ -855,7 +860,10 @@ potential land-cover changes during the monitoring period.
 
 .. _pyeo-step-3-2:
 
-.. dropdown:: 3.2 Define the land-cover classes
+3.2 Define the land-cover classes
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Establish the land-cover categories used
    during supervised classification.
@@ -903,7 +911,10 @@ potential land-cover changes during the monitoring period.
 
 .. _pyeo-step-3-3:
 
-.. dropdown:: 3.3 Add the training data
+3.3 Add the training data
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Provide representative reference samples
    for training the land-cover classifier.
@@ -946,7 +957,10 @@ potential land-cover changes during the monitoring period.
 
 .. _pyeo-step-3-4:
 
-.. dropdown:: 3.4 Configure the machine-learning classifier
+3.4 Configure the machine-learning classifier
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Train a supervised machine-learning classifier
    using the baseline imagery and labelled training samples.
@@ -1001,7 +1015,10 @@ potential land-cover changes during the monitoring period.
 
 .. _pyeo-step-3-5:
 
-.. dropdown:: 3.5 Review the classified map
+3.5 Review the classified map
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Assess the visual quality and plausibility
    of the generated baseline land-cover classification.
@@ -1045,7 +1062,10 @@ potential land-cover changes during the monitoring period.
 
 .. _pyeo-step-3-6:
 
-.. dropdown:: 3.6 Inspect individual training points
+3.6 Inspect individual training points
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Identify potentially incorrect or
    unrepresentative training samples.
@@ -1075,7 +1095,10 @@ potential land-cover changes during the monitoring period.
 
 .. _pyeo-step-3-7:
 
-.. dropdown:: 3.7 Confirm or correct the training classes
+3.7 Confirm or correct the training classes
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Improve the quality of the training dataset
    and the resulting baseline classification.
@@ -1165,8 +1188,12 @@ according to their forest monitoring objectives.
 
 .. _pyeo-step-4-1:
 
-.. dropdown:: 4.1 Create the PyEO Forest Alerts recipe
+4.1 Create the PyEO Forest Alerts recipe
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
    :open:
+   
 
    **Objective:** Configure the forest disturbance monitoring
    recipe and establish the visualisation environment.
@@ -1202,7 +1229,10 @@ according to their forest monitoring objectives.
 
 .. _pyeo-step-4-2:
 
-.. dropdown:: 4.2 Select the baseline classification
+4.2 Select the baseline classification
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Establish the baseline land-cover reference
    for the forest change detection analysis.
@@ -1239,7 +1269,10 @@ according to their forest monitoring objectives.
 
 .. _pyeo-step-4-3:
 
-.. dropdown:: 4.3 Configure the baseline and monitoring periods
+4.3 Configure the baseline and monitoring periods
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Define the temporal extent of the forest
    disturbance monitoring analysis.
@@ -1283,7 +1316,10 @@ according to their forest monitoring objectives.
 
 .. _pyeo-step-4-4:
 
-.. dropdown:: 4.4 Select the monitoring dates
+4.4 Select the monitoring dates
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Specify the start and end dates of the
    monitoring period.
@@ -1317,7 +1353,10 @@ according to their forest monitoring objectives.
 
 .. _pyeo-step-4-5:
 
-.. dropdown:: 4.5 Configure imagery pre-processing options
+4.5 Configure imagery pre-processing options
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Improve the quality and consistency of
    satellite observations used for forest change detection.
@@ -1354,7 +1393,10 @@ according to their forest monitoring objectives.
 
 .. _pyeo-step-4-6:
 
-.. dropdown:: 4.6 Configure the forest change detection rules
+4.6 Configure the forest change detection rules
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Establish the conditions under which
    observed land-cover changes are identified as potential
@@ -1415,7 +1457,10 @@ according to their forest monitoring objectives.
 
 .. _pyeo-step-4-7:
 
-.. dropdown:: 4.7 Define the land-cover class transitions
+4.7 Define the land-cover class transitions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Specify which land-cover transitions
    should trigger forest disturbance alerts.
@@ -1470,7 +1515,10 @@ according to their forest monitoring objectives.
 
 .. _pyeo-step-4-8:
 
-.. dropdown:: 4.8 Inspect the change detection layers
+4.8 Inspect the change detection layers
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Examine the spatial and temporal
    characteristics of detected forest disturbances.
@@ -1520,7 +1568,10 @@ according to their forest monitoring objectives.
 
 .. _pyeo-step-4-9:
 
-.. dropdown:: 4.9 Compare change detection at another location
+4.9 Compare change detection at another location
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Examine spatial differences in
    the timing and recurrence of detected disturbances.
@@ -1562,7 +1613,19 @@ according to their forest monitoring objectives.
 
 .. _pyeo-step-4-10:
 
-.. dropdown:: 4.10 Review the change-report layers
+4.10 Review the change-report layers
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
+
+   For a complete description of all 18 PyEO change-report
+   layers, refer to :ref:`pyeo-report-layers`.
+
+   .. button-ref:: pyeo-report-layers
+      :color: primary
+      :outline:
+
+      View all 18 change-report layers
 
    **Objective:** Interpret the different information
    layers generated by the PyEO Forest Alerts recipe.
@@ -1621,7 +1684,10 @@ according to their forest monitoring objectives.
 
 .. _pyeo-step-4-11:
 
-.. dropdown:: 4.11 Select the change-report bands for retrieval
+4.11 Select the change-report bands for retrieval
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Prepare the forest change detection
    outputs for export and subsequent validation.
@@ -1670,7 +1736,10 @@ according to their forest monitoring objectives.
 
 .. _pyeo-step-4-12:
 
-.. dropdown:: 4.12 Export the forest alerts to Earth Engine
+4.12 Export the forest alerts to Earth Engine
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Save the generated forest disturbance
    alert map for use in the validation application.
@@ -1793,8 +1862,12 @@ and evaluation steps:
 
 .. _pyeo-step-5-1:
 
-.. dropdown:: 5.1 Launch the Deforestation Alert Analysis application
+5.1 Launch the Deforestation Alert Analysis application
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
    :open:
+   
 
    **Objective:** Start the validation application and
    establish a project for reviewing forest disturbance
@@ -1885,7 +1958,10 @@ and evaluation steps:
 
 .. _pyeo-step-5-2:
 
-.. dropdown:: 5.2 AOI - Select the area to monitor
+5.2 AOI - Select the area to monitor
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Define the geographical area within
    which forest disturbance alerts will be reviewed.
@@ -1937,7 +2013,10 @@ and evaluation steps:
 
 .. _pyeo-step-5-3:
 
-.. dropdown:: 5.3 Alerts - Configure the forest alert source
+5.3 Alerts - Configure the forest alert source
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Import the PyEO forest disturbance
    alert map generated during the previous stage.
@@ -2046,7 +2125,10 @@ and evaluation steps:
 
 .. _pyeo-step-5-4:
 
-.. dropdown:: 5.4 Optional layers - Add supporting reference data
+5.4 Optional layers - Add supporting reference data
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Include additional spatial information
    that may assist in interpreting forest disturbance
@@ -2083,7 +2165,10 @@ and evaluation steps:
 
 .. _pyeo-step-5-5:
 
-.. dropdown:: 5.5 Period - Define the validation period
+5.5 Period - Define the validation period
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Establish the temporal window within
    which forest disturbance alerts will be reviewed.
@@ -2146,7 +2231,10 @@ and evaluation steps:
 
 .. _pyeo-step-5-6:
 
-.. dropdown:: 5.6 Download and harmonize the alert data
+5.6 Download and harmonize the alert data
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Download and align the imported alert
    data to a common spatial grid for subsequent
@@ -2244,7 +2332,10 @@ and evaluation steps:
 
 .. _pyeo-step-5-7:
 
-.. dropdown:: 5.7 Integrate and vectorize the forest alerts
+5.7 Integrate and vectorize the forest alerts
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Convert the raster-based forest
    disturbance alert map into discrete alert polygons
@@ -2325,7 +2416,10 @@ and evaluation steps:
 
 .. _pyeo-step-5-8:
 
-.. dropdown:: 5.8 Questionnaire - Configure alert review questions
+5.8 Questionnaire - Configure alert review questions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Collect additional information
    about each forest disturbance alert during
@@ -2401,7 +2495,10 @@ and evaluation steps:
 
 .. _pyeo-step-5-9:
 
-.. dropdown:: 5.9 Evaluation - Start the alert analysis
+5.9 Evaluation - Start the alert analysis
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Configure the manual alert review
    process and begin evaluating individual forest
@@ -2438,7 +2535,10 @@ and evaluation steps:
 
 .. _pyeo-step-5-10:
 
-.. dropdown:: 5.10 Review the first forest disturbance alert
+5.10 Review the first forest disturbance alert
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Examine supporting satellite
    observations and determine whether the detected
@@ -2519,7 +2619,10 @@ and evaluation steps:
 
 .. _pyeo-step-5-11:
 
-.. dropdown:: 5.11 Complete the questionnaire and save the verdict
+5.11 Complete the questionnaire and save the verdict
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Record additional information
    associated with the reviewed forest disturbance.
@@ -2582,7 +2685,10 @@ and evaluation steps:
 
 .. _pyeo-step-5-12:
 
-.. dropdown:: 5.12 Export individual forest alert products
+5.12 Export individual forest alert products
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Generate supporting spatial data,
    reports and visual evidence for individual
@@ -2642,7 +2748,10 @@ and evaluation steps:
 
 .. _pyeo-step-5-13:
 
-.. dropdown:: 5.13 Review the remaining forest disturbance alerts
+5.13 Review the remaining forest disturbance alerts
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Continue the manual evaluation
    process for the remaining detected alerts.
@@ -2704,7 +2813,10 @@ and evaluation steps:
 
 .. _pyeo-step-5-14:
 
-.. dropdown:: 5.14 Review the final validation summary
+5.14 Review the final validation summary
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Examine the results of the manual
    forest disturbance alert evaluation.
@@ -2763,7 +2875,10 @@ and evaluation steps:
 
 .. _pyeo-step-5-15:
 
-.. dropdown:: 5.15 Export the final validation results
+5.15 Export the final validation results
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. dropdown:: View instructions
 
    **Objective:** Save the reviewed forest disturbance
    alerts and associated validation information for
@@ -2895,33 +3010,72 @@ Workflow outputs
      - Reviewed polygons, verdicts, supporting images and reports
      - Follow-up, reporting and parameter refinement
 
+
 Troubleshooting and quality checks
 ----------------------------------
 
-**Area of interest or training assets are not visible**
-   Confirm that the selected Earth Engine account has access to the relevant assets and that the correct project and asset paths have been used.
+Expand the relevant issue below for troubleshooting guidance.
 
-**Training points do not match the legend**
-   Check class identifiers, class names, geometry and training-data attributes. Each numeric class value must correspond to the intended legend category.
+.. dropdown:: Area of interest or training assets are not visible
+   :color: info
+   :icon: question
 
-**The classified image appears implausible**
-   Inspect the training points and mosaic quality, adjust training data or classifier settings, and evaluate against independent reference information where available.
+   Confirm that the selected Earth Engine account has access to
+   the relevant assets and that the correct project and asset
+   paths have been used.
 
-**Few or no alerts appear**
-   Check the monitoring dates, usable image availability, cloud masking, selected class transitions and NDVI/recurrence/consistency thresholds. Do not lower thresholds without considering false positives.
+.. dropdown:: Training points do not match the legend
+   :color: info
+   :icon: question
 
-**Validation cannot read the alert asset**
-   Confirm the Earth Engine image export completed and that the selected format is **SEPAL PyEO alerts** with ``binary_timeseries_decision`` and ``fcd_decision_map`` mapped to the correct fields.
+   Check class identifiers, class names, geometry and
+   training-data attributes. Each numeric class value must
+   correspond to the intended legend category.
 
-**The validation application does not start**
-   Check that the required SEPAL compute instance is running and that your account has sufficient resources.
+.. dropdown:: The classified image appears implausible
+   :color: info
+   :icon: question
 
-**Alert areas or dates look incorrect**
-   Verify the AOI, CRS, output scale, date-band interpretation and harmonisation grid. Review sample locations against before/after imagery.
+   Inspect the training points and mosaic quality, adjust
+   training data or classifier settings, and evaluate against
+   independent reference information where available.
+
+.. dropdown:: Few or no alerts appear
+   :color: info
+   :icon: question
+
+   Check the monitoring dates, usable image availability,
+   cloud masking, selected class transitions and
+   NDVI/recurrence/consistency thresholds. Do not lower
+   thresholds without considering false positives.
+
+.. dropdown:: Validation cannot read the alert asset
+   :color: info
+   :icon: question
+
+   Confirm the Earth Engine image export completed and that
+   the selected format is **SEPAL PyEO alerts** with
+   ``binary_timeseries_decision`` and ``fcd_decision_map``
+   mapped to the correct fields.
+
+.. dropdown:: The validation application does not start
+   :color: info
+   :icon: question
+
+   Check that the required SEPAL compute instance is running
+   and that your account has sufficient resources.
+
+.. dropdown:: Alert areas or dates look incorrect
+   :color: info
+   :icon: question
+
+   Verify the AOI, CRS, output scale, date-band interpretation
+   and harmonisation grid. Review sample locations against
+   before/after imagery.
 
 
-References and further reading
-------------------------------
+Further Reading
+---------------
 
 * `SEPAL documentation <https://docs.sepal.io/en/latest/>`_ — general SEPAL recipes and application guidance.
 * `SEPALSTYLE guide <https://docs.sepal.io/en/latest/team/style_guide.html>`_ — writing and interface terminology conventions.
@@ -2929,14 +3083,217 @@ References and further reading
 * `PyEO software documentation <https://clcr.github.io/pyeo/>`_ — background on Python for Earth Observation.
 * `AIM4Forests programme <https://www.fao.org/in-action/aim4forests/en>`_ — programme context.
 
-.. note::
 
-   **Documentation source:** *PyEO Forest Alerts on SEPAL —
-   UI workflow walkthrough* (Heiko Balzter, Ivan Reading,
-   Mateus de Souza Macul and Chandana Pantula).
+References
+----------
 
-   This guide is based on the Mato Grosso, Brazil pilot
-   demonstration developed within the AIM4Forests programme.
+#. Pyeo: A Python package for near-real-time forest cover change detection from Earth observation using machine learning.
 
-   Verify the configuration and parameter settings against
-   the currently deployed SEPAL recipes before operational use.
+   `https://doi.org/10.1016/j.cageo.2022.105192 <https://doi.org/10.1016/j.cageo.2022.105192>`_
+
+#. Pyeo: Automated satellite imagery processing.
+
+   `https://zenodo.org/records/3689674 <https://zenodo.org/records/3689674>`_
+
+#. Near Real-Time Change Detection System Using Sentinel-2 and Machine Learning: A Test for Mexican and Colombian Forests.
+
+   `https://doi.org/10.3390/rs14030707 <https://doi.org/10.3390/rs14030707>`_
+
+#. Due Diligence for Deforestation-Free Supply Chains with Copernicus Sentinel-2 Imagery and Machine Learning.
+
+   `https://doi.org/10.3390/f15040617 <https://doi.org/10.3390/f15040617>`_
+
+
+Acknowledgement
+---------------
+
+Professor Heiko Balzter, Dr Ivan Reading, Dr Matthew Payne, Mateus de Souza Macul, Chandana Pantula.
+
+
+.. _pyeo-appendix:
+
+Appendix
+--------
+
+.. _pyeo-report-layers:
+
+PyEO change-report layers
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The PyEO change-report product contains 18 layers
+providing information on image availability, cloud
+occlusion, classification changes, change detection
+repeatability and binary change decisions.
+
+.. list-table:: Description of PyEO change-report layers
+   :header-rows: 1
+   :widths: 10 90
+   :class: longtable
+
+   * - Layer
+     - Description
+
+   * - 1
+     - **Total Image Count:** The number of images
+       processed per pixel - number of available images
+       within overall cloud percentage cover limit set
+       in a .ini file.
+
+   * - 2
+     - **Occluded Image Count:** Counts number of cloud
+       occluded (or out-of-orbit) images that are thus
+       unavailable for classification and analysis.
+
+   * - 3
+     - **Classifier Change Detection Count:** Count if
+       a from/to change of classification was detected.
+
+   * - 4
+     - **First-Change Trigger for Combined Classifier+dNDVI
+       Validated Change Detection:** Earliest classification
+       change date where (not missing data & not cloud).
+
+   * - 5
+     - **Combined Classifier+dNDVI Validated Change
+       Detection Count:** Count if a change was detected
+       after a first change has already been detected.
+
+   * - 6
+     - **Combined Classifier+dNDVI Validated No Change
+       Detection Count:** Count if a no change was detected
+       after a first change has already been detected.
+
+   * - 7
+     - **Cloud Occlusion Count:** Count if a cloud occlusion
+       (or out-of-orbit) occurred after a first change has
+       already been detected.
+
+   * - 8
+     - **Valid Image Count:** Total number of valid
+       (no cloud) images for this pixel since first
+       change was detected.
+
+   * - 9
+     - **Change Detection Repeatability:** Repeatability
+       of change detection after first change is detected -
+       as a percentage of available valid images.
+
+   * - 10
+     - **Binary time-series decision:** Based on
+       ``percentage_probability_threshold`` and
+       ``minimum_required_validated_detections_threshold``.
+
+   * - 11
+     - **Binary time-series decision by first-change date:**
+       First change date masked by Binary Decision.
+
+   * - 12
+     - **dNDVI Only Change Detection Count:** Count if
+       a change was detected by the dNDVI test and that
+       not cloud occluded (or out-of-orbit).
+
+   * - 13
+     - **Binary time-series decision:** Based on dNDVI Only
+       and ``minimum_required_dNDVI_detections_threshold``.
+
+   * - 14
+     - **Binary time-series decision:** Based on
+       Classifier Only.
+
+   * - 15
+     - **Combined Classifier+dNDVI Binary time-series
+       decision:** Based on Classifier AND dNDVI opinion.
+
+   * - 16
+     - **FROM Classification Count**
+
+   * - 17
+     - **TO Classification Count**
+
+   * - 18
+     - **Binary Decision Thresholds on FROM and TO
+       Classification Counts**
+
+.. _pyeo-ghana-pilot:
+
+A.1 Ghana pilot site configuration
+----------------------------------
+
+The following parameters can be used to reproduce the
+PyEO Forest Alerts workflow for the Ghana pilot site
+in the Ashanti Region.
+
+.. list-table:: Ghana pilot site configuration
+   :header-rows: 1
+   :widths: 35 65
+
+   * - Parameter
+     - Definition
+   * - Area of Interest
+     - Ghana, Ashanti Region
+   * - Baseline period
+     - 2022-01-01 to 2023-01-01
+   * - Monitoring period
+     - 2023-01-01 to 2024-01-01
+   * - Land-cover classes
+     - Forest, Soil and Disturbed Vegetation
+   * - Class transitions
+     - FROM {Forest} → TO {Soil, Disturbed Vegetation}
+   * - Data source
+     - Sentinel-2
+   * - Wavebands
+     - Blue, Green, Red, NIR, SWIR1, SWIR2,
+       Red-Edge1, Red-Edge2, Red-Edge3, Red-Edge4,
+       Aerosol, Water Vapor
+   * - Imagery corrections
+     - Surface Reflectance only
+   * - Maximum scene cloud cover
+     - 75%
+   * - Per-pixel maximum cloud probability
+     - 20%
+   * - AOI asset path
+     - ``projects/aim4forests-499914/assets/Ghana_AOI``
+   * - Training points asset path
+     - ``projects/aim4forests-499914/assets/Ghana_trainingPoints``    
+
+.. _pyeo-kenya-pilot:
+
+A.2 Kenya pilot site configuration
+----------------------------------
+
+The following parameters can be used to reproduce the
+PyEO Forest Alerts workflow for the Kenya pilot site
+in Trans Nzoia County.
+
+.. list-table:: Kenya pilot site configuration
+   :header-rows: 1
+   :widths: 35 65
+
+   * - Parameter
+     - Definition
+   * - Area of Interest
+     - Kenya, Trans Nzoia County
+   * - Baseline period
+     - 2020-01-01 to 2021-01-01
+   * - Monitoring period
+     - 2021-01-01 to 2022-01-01
+   * - Land-cover classes
+     - Forest, Soil, Grassland and Urban
+   * - Class transitions
+     - FROM {Forest} → TO {Soil, Grassland, Urban}
+   * - Data source
+     - Sentinel-2
+   * - Wavebands
+     - Blue, Green, Red, NIR, SWIR1, SWIR2,
+       Red-Edge1, Red-Edge2, Red-Edge3, Red-Edge4,
+       Aerosol, Water Vapor
+   * - Imagery corrections
+     - Surface Reflectance only
+   * - Maximum scene cloud cover
+     - 75%
+   * - Per-pixel maximum cloud probability
+     - 30%
+   * - AOI asset path
+     - ``projects/aim4forests-499914/assets/Kenya_AOI``
+   * - Training points asset path
+     - ``projects/aim4forests-499914/assets/Kenya_trainingPoints``        
