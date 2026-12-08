@@ -19,6 +19,7 @@ Modules with the **Other** tag include:
     dwn/gee-source
     dwn/weplan
     dwn/basin-river
+    dwn/spatial_risk
 
 .. csv-table::
 
@@ -34,4 +35,5 @@ Modules with the **Other** tag include:
     :doc:`dwn/gee-source`,"Extract source code from any GEE app URL"
     :doc:`dwn/weplan`,"Explore restoration planning solution provided by WePlan - Forests"
     :doc:`dwn/basin-river`,"Get Forest Cover Change by upstream sub-catchment"
+    :doc:`dwn/spatial_risk`,"Map where deforestation is most likely to happen next, from past forest change and its drivers"
 
