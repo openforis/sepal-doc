@@ -53,8 +53,22 @@ html[data-theme]
   > img:not(.only-dark):not(.dark-light) {
   border-radius: 10px;
   filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.35));
-  /* paragraph spacing (1rem) plus the part of the shadow below the image (4px offset + 12px blur) */
-  margin-bottom: calc(1rem + 16px);
+  /* room for the part of the shadow below the image (4px offset + 12px blur);
+     vertical-align removes the gap left for text descenders below inline images */
+  margin-bottom: 16px;
+  vertical-align: top;
+}
+/* at the end of a section the next heading's own top margin is enough: no extra
+   space after the last image (or the last pair of side-by-side images) */
+html[data-theme]
+  .bd-content
+  a[data-lightbox]:last-child
+  > img:not(.only-dark):not(.dark-light),
+html[data-theme]
+  .bd-content
+  a[data-lightbox]:has(+ a[data-lightbox]:last-child)
+  > img[width="49%"]:not(.only-dark):not(.dark-light) {
+  margin-bottom: 0;
 }
 .lightbox .lb-image {
   border-radius: 10px;
