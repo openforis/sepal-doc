@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sepal-doc\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-13 11:34+0000\n"
-"PO-Revision-Date: 2026-11-16 15:12\n"
+"POT-Creation-Date: 2026-12-03 13:18+0000\n"
+"PO-Revision-Date: 2026-12-08 14:05\n"
 "Last-Translator: \n"
 "Language: sv\n"
 "Language-Team: Swedish\n"
@@ -11,7 +11,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 "X-Crowdin-Project: sepal-doc\n"
 "X-Crowdin-Project-ID: 562097\n"
 "X-Crowdin-Language: sv-SE\n"
@@ -116,6 +116,14 @@ msgstr ""
 
 #: ../../source/modules/other.rst:1
 msgid "Get Forest Cover Change by upstream sub-catchment"
+msgstr ""
+
+#: ../../source/modules/other.rst:1
+msgid ":doc:`dwn/spatial_risk`"
+msgstr ""
+
+#: ../../source/modules/other.rst:1
+msgid "Map where deforestation is most likely to happen next, from past forest change and its drivers"
 msgstr ""
 
 #~ msgid "List of the modules gathered under the Other tag:"
