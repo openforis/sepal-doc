@@ -6,7 +6,7 @@ PyEO Forest Alerts on SEPAL
 
 .. admonition:: acknowledgements
 
-    The SEPAL team thanks the University of Leicester Institute for Environmental Futures and the AIM4Forests project for contributing this article to SEPAL documentation.
+    The SEPAL team thanks the University of Leicester Institute for Environmental Futures and the AIM4Forests project for contributing this article to SEPAL documentation. The workflow builds on the Pyeo Python package described in Roberts et al. (2022).
 
 .. TODO(authors): confirm the acknowledgement wording and add an author note
    (see the "Author" note in mangrove_mapping.rst) before the pull request.
@@ -29,7 +29,7 @@ PyEO Forest Alerts on SEPAL
 Overview
 --------
 
-Standard change detection gives one "before and after" view of land-cover change. Python for Earth Observation (PyEO) Forest Alerts System (FAS) goes further: it checks whether a change is *consistent* across a monitoring time series, and summarizes the result in a change report. PyEO is an open-source Python library developed by the University of Leicester (Pacheco-Pascagaza et al., 2022; Reading et al., 2024).
+Standard change detection gives one "before and after" view of land-cover change. Python for Earth Observation (PyEO) Forest Alerts System (FAS) goes further: it checks whether a change is *consistent* across a monitoring time series, and summarizes the result in a change report. PyEO is an open-source Python library developed by the University of Leicester (Pacheco-Pascagaza et al., 2022; Roberts et al., 2022; Reading et al., 2024).
 
 **PyEO Forest Alerts on SEPAL** is the SEPAL implementation of this method. It is not a single tool: you create alerts by combining several SEPAL recipes, then review them with the alert validation app. This article is a training tutorial that takes you through the whole chain, one screen at a time, using a pilot site in Mato Grosso, Brazil.
 
@@ -37,7 +37,7 @@ In this article, learn how to:
 
 -   register for the accounts and resources you need (:ref:`Section 1 <pyeo-setup>`);
 -   choose the tutorial site and its parameters (:ref:`Section 2 <pyeo-site>`);
--   prepare a SEPAL project for the site (:ref:`Section 3 <pyeo-preparation>`);
+-   prepare a SEPAL folder for the site's recipes (:ref:`Section 3 <pyeo-preparation>`);
 -   build a baseline optical mosaic (:ref:`Section 4 <pyeo-mosaic>`);
 -   classify the baseline to create a land-cover map and trained classifier (:ref:`Section 5 <pyeo-classification>`);
 -   generate and export a change report with the **Forest change alerts (PyEO)** recipe (:ref:`Section 6 <pyeo-alerts>`); and
@@ -54,7 +54,7 @@ The workflow has five stages. Each stage produces an output that the next stage 
         rankdir=LR;
         node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, color="#61716B", fontcolor="#24322E"];
         edge [fontname="Helvetica", fontsize=9, color="#61716B", fontcolor="#61716B"];
-        prep [label="1. Preparation\nAccounts, project,\nrecipes", fillcolor="#F3D878"];
+        prep [label="1. Preparation\nAccounts, folder,\nrecipes", fillcolor="#F3D878"];
         mosaic [label="2. Mosaic\nBaseline optical\nmosaic", fillcolor="#F2B857"];
         classif [label="3. Classification\nBaseline land-cover\nmap and classifier", fillcolor="#E99B72"];
         alerts [label="4. PyEO Alerts\nChange report", fillcolor="#DF6F7B"];
@@ -73,8 +73,8 @@ The workflow has five stages. Each stage produces an output that the next stage 
       - SEPAL tool
       - What you produce
     * - 1. Preparation
-      - **Process** tab, projects and recipes
-      - A project that holds the recipes of one site
+      - **Process** tab, folders and recipes
+      - A folder that holds the recipes of one site
     * - 2. Mosaic
       - **Optical mosaic** recipe
       - A cloud-free baseline mosaic, exported as a Google Earth Engine (GEE) asset
@@ -142,12 +142,21 @@ Connect your GEE account in SEPAL so that recipes can read from and write to you
 1.4 Request SEPAL resources
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-SEPAL is free to use, but exporting data requires a small computation quota. You will export three products in this workflow: the baseline mosaic, the change report and, optionally, files from the validation app.
+SEPAL is free to use, but new accounts start with no spending or storage allowance. This workflow needs resources for two reasons:
+
+-   exporting data to GEE (the baseline mosaic and the change report) requires a small computation quota; and
+-   the **Deforestation alert analysis** app runs on a SEPAL instance, so it requires instance spending. It also stores the data that it downloads, which requires storage spending.
+
+Request the allowance before you start, so that you can complete every stage.
 
 1. Select the **User report** button (displayed as **$ 0/h**) in the lower-right corner of the **SEPAL interface**.
 2. Select **Request additional resources**.
-3. Enter the amounts you need. A small allocation is enough for the tutorial site.
+3. Request USD 20/month of instance spending and USD 20/month of storage spending. This is sufficient for the tutorial.
 4. Enter a short message describing your work (for example, "Forest alerts tutorial") and select **Apply**.
+
+.. TODO(screenshot): the request form now has to be captured with the instance and storage
+   spending fields filled in. Confirm whether USD 20/month is entered once for each field
+   (this text) or as one combined amount, and whether a storage quota in GB is also needed.
 
 .. thumbnail:: ../_images/setup/register/sepal_request_button.png
     :title: The user report button
@@ -161,7 +170,11 @@ SEPAL is free to use, but exporting data requires a small computation quota. You
 
 .. important::
 
-    You cannot export a recipe as an asset or a :code:`.tif` file without a small computation quota. See :doc:`../setup/resource` for more information.
+    You cannot export a recipe as an asset or a :code:`.tif` file without a small computation quota, and you cannot run the **Deforestation alert analysis** app without instance spending. See :doc:`../setup/resource` for more information.
+
+.. tip::
+
+    When you start the **Deforestation alert analysis** app in :ref:`Section 7 <pyeo-validation>`, select a **c4** instance. It is sufficient for the tutorial and keeps your spending low. Close the instance when you have finished.
 
 .. _pyeo-site:
 
@@ -270,27 +283,30 @@ You can also follow this tutorial with the Ghana or Kenya pilot sites. Use the B
 3. Stage 1 – Preparation
 ------------------------
 
-*Stage 1 of 5: organize your work in a SEPAL project.*
+*Stage 1 of 5: organize your work in a SEPAL folder.*
 
-Every step in this workflow is saved as a SEPAL *recipe*, a record of the parameters used to make a dataset. Recipes that belong together are kept in a *project*, so the whole chain for one site stays in one place.
+Every step in this workflow is saved as a SEPAL *recipe*, a record of the parameters used to make a dataset. Recipes that belong together are kept in a *folder*, so the whole chain for one site stays in one place.
 
-3.1 Open the Process tab and select a project
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+3.1 Open the Process tab and select a folder
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1. Open the **Process** tab in the **SEPAL interface**.
-2. Select **Projects** to list your projects.
-3. Select **Brazil_MatoGrosso**. If it does not exist, create a project with that name.
+2. In the recipe list, open the folder **Brazil_MatoGrosso**. If it does not exist, create a folder with that name.
 
-.. TODO(screenshot): confirm the steps for creating a new project, and capture them.
+.. TODO(UI): SEPAL now uses folders, not projects, to organize recipes. Confirm the exact
+   steps and labels for creating and opening a folder, and update this section.
+
+.. TODO(screenshot): recapture select_project.png, project_recipes.png and add_recipe.png
+   for the folder interface (and rename the first two, for example select_folder.png).
 
 .. thumbnail:: ../_images/workflows/pyeo_forest_alerts/select_project.png
-    :title: Select the project for the pilot site
+    :title: Select the folder for the pilot site
     :group: pyeo-preparation
 
-The recipe list now shows only the recipes of the selected project. As you work through this article, the list grows to hold the whole chain.
+The recipe list now shows only the recipes of the selected folder. As you work through this article, the list grows to hold the whole chain.
 
 .. thumbnail:: ../_images/workflows/pyeo_forest_alerts/project_recipes.png
-    :title: The recipes of the Brazil project, listed together
+    :title: The recipes of the Brazil folder, listed together
     :group: pyeo-preparation
 
 3.2 Plan your recipes
@@ -786,12 +802,14 @@ A change report shows where PyEO detected a change, not whether the change is fo
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1. Open the **Apps** tab and start **Deforestation alert analysis**.
-2. In the **Project** window, select **New project**. The window also lets you manage and import saved projects.
-3. Enter a name (for example, :code:`Brazil_MatoGrosso_4mnths`) and select **Create**.
+2. When SEPAL asks for an instance, select **c4**. It is sufficient for the tutorial. Check that you have requested instance spending (:ref:`Section 1.4 <pyeo-setup>`).
+3. In the **Project** window, select **New project**. The window also lets you manage and import saved projects.
+4. Enter a name (for example, :code:`Brazil_MatoGrosso_4mnths`) and select **Create**.
 
 A project stores the AOI, alert sources, periods and review results. The **Workflow** panel on the right then opens, with eight steps.
 
-.. TODO(screenshot): confirm the name and location of the app in the Apps tab.
+.. TODO(screenshot): confirm the name and location of the app in the Apps tab, and capture
+   the instance selection (c4).
 
 .. thumbnail:: ../_images/workflows/pyeo_forest_alerts/val_create_project.png
     :title: Create a new project
@@ -999,3 +1017,5 @@ References
 Pacheco-Pascagaza, A. M., Gou, Y., Louis, V., Roberts, J. F., Rodríguez-Veiga, P., Bispo, P. da C., Espírito-Santo, F. D. B., Robb, C., Upton, C., Galindo, G., Cabrera, E., Cendales, I. P. P., Santiago, M. A. C., Negrete, O. C., Meneses, C., Iñiguez, M., & Balzter, H. (2022). Near real-time change detection system using Sentinel-2 and machine learning: A test for Mexican and Colombian forests. *Remote Sensing*, 14(3), 707. https://doi.org/10.3390/rs14030707
 
 Reading, I., Bika, K., Drakesmith, T., McNeill, C., Cheesbrough, S., Byrne, J., & Balzter, H. (2024). Due diligence for deforestation-free supply chains with Copernicus Sentinel-2 imagery and machine learning. *Forests*, 15(4), 617. https://doi.org/10.3390/f15040617
+
+Roberts, J. F., Mwangi, R., Mukabi, F., Njui, J., Nzioka, K., Ndambiri, J. K., Bispo, P. C., Espirito-Santo, F. D. B., Gou, Y., Johnson, S. C. M., Louis, V., Pacheco-Pascagaza, A. M., Rodriguez-Veiga, P., Tansey, K., Upton, C., Robb, C., & Balzter, H. (2022). Pyeo: A Python package for near-real-time forest cover change detection from Earth observation using machine learning. *Computers & Geosciences*, 167, 105192. https://doi.org/10.1016/j.cageo.2022.105192
