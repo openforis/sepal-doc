@@ -30,6 +30,7 @@ SEPAL workflows include:
     Standard operating procedures<sop_template>
     Continuous degradation detection<coded>
     Near real-time forest disturbance mapping (CCDC-based)<nrt>
+    pyeo_forest_alerts
     BayTS NRT Monitoring<bayts>
     Direct drivers assessment<drivers>
     peatland_mapping
