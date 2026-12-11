@@ -39,7 +39,7 @@ In this article, learn how to:
 -   choose the tutorial site and its parameters (:ref:`Section 2 <pyeo-site>`);
 -   prepare a SEPAL folder for the site's recipes (:ref:`Section 3 <pyeo-preparation>`);
 -   build a baseline optical mosaic (:ref:`Section 4 <pyeo-mosaic>`);
--   classify the baseline to create a land-cover map and trained classifier (:ref:`Section 5 <pyeo-classification>`);
+-   classify the baseline to create a land cover map and trained classifier (:ref:`Section 5 <pyeo-classification>`);
 -   generate and export a change report with the **Forest change alerts (PyEO)** recipe (:ref:`Section 6 <pyeo-alerts>`); and
 -   validate the alerts and export the results (:ref:`Section 7 <pyeo-validation>`).
 
@@ -56,7 +56,7 @@ The workflow has five stages. Each stage produces an output that the next stage 
         edge [fontname="Helvetica", fontsize=9, color="#61716B", fontcolor="#61716B"];
         prep [label="1. Preparation\nAccounts, folder,\nrecipes", fillcolor="#F3D878"];
         mosaic [label="2. Mosaic\nBaseline optical\nmosaic", fillcolor="#F2B857"];
-        classif [label="3. Classification\nBaseline land-cover\nmap and classifier", fillcolor="#E99B72"];
+        classif [label="3. Classification\nBaseline land cover\nmap and classifier", fillcolor="#E99B72"];
         alerts [label="4. PyEO Alerts\nChange report", fillcolor="#DF6F7B"];
         valid [label="5. Validation\nConfirmed alerts", fillcolor="#CC66A5"];
         prep -> mosaic [label="AOI"];
@@ -170,7 +170,7 @@ Request the allowance before you start, so that you can complete every stage.
 
 .. important::
 
-    You cannot export a recipe as an asset or a :code:`.tif` file without a small computation quota, and you cannot run the **Deforestation alert analysis** app without instance spending. See :doc:`../setup/resource` for more information.
+    You cannot export a recipe as an asset or a :code:`.tif` file without a small computation quota, and you cannot run the **Deforestation alert analysis** app (:ref:`Section 7 <pyeo-validation>`) without instance spending. See :doc:`../setup/resource` for more information.
 
 .. tip::
 
@@ -291,7 +291,8 @@ Every step in this workflow is saved as a SEPAL *recipe*, a record of the parame
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1. Open the **Process** tab in the **SEPAL interface**.
-2. In the recipe list, open the folder **Brazil_MatoGrosso**. If it does not exist, create a folder with that name.
+2. Under the **Add recipe** button drop-down menu, select **Add folder** and create a new folder called **Brazil_MatoGrosso**.
+3. Open the folder **Brazil_MatoGrosso**.
 
 .. TODO(UI): SEPAL now uses folders, not projects, to organize recipes. Confirm the exact
    steps and labels for creating and opening a folder, and update this section.
@@ -385,7 +386,7 @@ The AOI appears on the map.
 A one-year window covers a full cycle of vegetation growth and captures the seasonal variation of the land cover. Use a baseline that represents a stable period.
 
 1. Select the **DAT** tab.
-2. Set the **Target date** to :code:`2019-07-02`.
+2. Select **More** and set the **Target date** to :code:`2019-07-02`.
 3. Set **Past seasons** and **Future seasons** to 0.
 
 The window now runs from 2019-01-01 to 2020-01-01, so only imagery from the baseline year is used.
@@ -410,7 +411,7 @@ Scenes with more cloud cover than this are left out of the mosaic. A relatively 
 4.4 Set corrections and cloud masking
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-1. Select the **CMP** tab.
+1. Select the **CMP** tab and activate **More** options.
 2. Under **Corrections**, select **SR** (surface reflectance).
 3. Under **Orbit overlap**, select **Keep**. Under **Tile overlap**, select **Quick remove**.
 4. Under **Cloud masking**, set the **SEPAL cloud score** to a maximum cloud probability of 30%.
@@ -428,14 +429,19 @@ Scenes with more cloud cover than this are left out of the mosaic. A relatively 
 4.5 Export the baseline mosaic
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Export the mosaic as a GEE asset. The asset loads much faster than the recipe, which speeds up the classification stage.
+Export the mosaic as a GEE asset. The asset loads much faster than the recipe, which speeds up the classification stage. This tutorial follows the parameters showed in the table in :ref:`Section 2 <pyeo-site>` for exporting the baseline mosaic. 
 
 1. Select the **Retrieve** button (cloud icon) in the upper-right corner of the map.
-2. Select **Google Earth Engine asset** as the destination.
-3. Enter the asset ID |ASSET_BRAZIL_BASELINE_MOSAIC|.
-4. Select **Retrieve**.
+2. Select the bands to **Retrieve**. The tutorial uses the following wavebands: Blue, Green, Red, NIR, SWIR1, SWIR2, Red-Edge1, Red-Edge2, Red-Edge3, Red-Edge4, Aerosol, Water Vapor.
+3. Set **Scale** to 10 meters. 
+4. Select **Google Earth Engine asset** as the destination.
+5. Enter the asset type as **Image** and ID |ASSET_BRAZIL_BASELINE_MOSAIC|.
+6. Select **Retrieve**.
 
 .. TODO(screenshot): capture the Retrieve window of the optical mosaic recipe.
+.. thumbnail:: ../_images/workflows/pyeo_forest_alerts/mosaic_export.png
+    :title: Baseline mosaic exported as a GEE asset
+    :group: pyeo-mosaic
 
 The export runs as a task. When it finishes, the asset appears in your GEE **Assets** list.
 
@@ -480,16 +486,16 @@ The legend lists the land-cover classes. In the **LEG** tab, add the four classe
     * - Value
       - Class
       - Colour
-    * - 1
+    * - 0
       - Forest
       - Dark green
-    * - 2
+    * - 1
       - Soil
       - Orange
-    * - 3
+    * - 2
       - Grassland
       - Light green
-    * - 4
+    * - 3
       - Dry_Forest
       - Tan
 
@@ -548,6 +554,9 @@ If an area is wrong, select a training point on the map to see its coordinates a
     :title: Check, correct or remove a training point
     :group: pyeo-classification
 
+.. important::
+  
+    The classification is the baseline for the change report. Check it carefully, because errors here create false alerts later. Make sure to understand how the algorithm works and how to adjust its parameters. 
 .. seealso::
 
     See :doc:`../cookbook/classification` for a full description of the **Classification** recipe.
@@ -606,7 +615,7 @@ The **SRC** tab links the recipe to the baseline classification and defines whic
 4. Set the **Maximum scene cloud cover** for each monitoring image. The value is inherited from the mosaic used by the classification, and you can change it. Keep it relatively high to allow more images for evaluation. Images above this value are removed from the time series.
 5. Under **From classes (baseline)**, select **Forest**.
 6. Under **To classes (monitoring)**, select **Soil** and **Grassland**.
-7. Select **Close**.
+7. Select **Next**.
 
 These classes come from the classification recipe, so changing the classes there changes the choices here.
 
@@ -621,7 +630,7 @@ The **DAT** tab shows the **Baseline window**, which is inherited from the class
 
 1. Select the **DAT** tab.
 2. Set the monitoring window **From** :code:`2021-05-01` **To** :code:`2021-08-31`.
-3. Select **Close**.
+3. Select **Next**.
 
 .. thumbnail:: ../_images/workflows/pyeo_forest_alerts/alerts_dates.png
     :title: Baseline window inherited, monitoring window set
@@ -647,7 +656,7 @@ Choose a monitoring window that:
 
 Pre-processing improves the quality of the images in the monitoring time series. Several options are inherited from the optical mosaic in the classification recipe.
 
-1. Select the **PRC** tab.
+1. Select the **PRC** tab and select show **More**.
 2. Under **Corrections**, select **SR**. Select **BRDF** only if you need to correct for bidirectional reflectance distribution function effects, which uses more computation memory.
 3. Under **Orbit overlap**, select **Keep**. Under **Tile overlap**, select **Quick remove**.
 4. Under **Cloud masking**, set the **SEPAL cloud score** to a maximum cloud probability of 30% and **S2 Cloud Score+** (band **CS_CDF**) to 45%.
@@ -668,7 +677,7 @@ Pixels with a cloud probability above these values are masked out of the monitor
 
 The detection rules decide which changes are confirmed as alerts. The values are optional because defaults are provided, but adjust them to suit your goal.
 
-1. Select the **OPT** tab.
+1. Select the **OPT** tab and select show **More**.
 2. Set **Require drop** to **Yes** and select **NDVI** as the **Index**.
 3. Set the **Minimum drop** to 0.36.
 4. Set the **Minimum repeatability** to 75%.
@@ -710,7 +719,7 @@ The detection rules decide which changes are confirmed as alerts. The values are
 6.7 Explore the change report
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-When the change report is ready, the map shows its default layer, **Total changes**: the number of changes between the from and to classes at each pixel.
+When the change report is ready, the map shows its default layer, **Total changes**: the number of changes between the "from" and "to" classes at each pixel.
 
 The change report has more layers, including the **first change date (FCD) decision map**, which shows the date of the first change that passed the detection rules. To compare layers side by side, arrange them in a four-pane map: the baseline classification, the baseline or recent imagery, the total changes and the first change date.
 
@@ -792,7 +801,7 @@ The export runs as a task and may take several minutes. When it finishes, the as
 
 *Stage 5 of 5: confirm which alerts are real.*
 
-A change report shows where PyEO detected a change, not whether the change is forest loss. In the last stage, use the **Deforestation alert analysis** app to review every alert, to record a verdict and to export the results. The app shows before and after Sentinel-2 imagery for each alert, so you can judge it by eye.
+A change report shows where PyEO detected a change, not whether the change is forest loss. In the last stage, use the **Deforestation alert analysis** app to review every alert, to record a verdict and to export the results. The app shows before and after Sentinel-2 imagery for each alert, so you can judge it by visual interpretation. 
 
 .. note::
 
@@ -828,7 +837,23 @@ The map zooms to the AOI.
     :title: Select the area to monitor
     :group: pyeo-validation
 
-7.3 Step 2 – Add the PyEO alerts as a source
+7.3 Step 2 - Review period
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In step 2, define the period of alerts to review.
+
+1. Select **New period**.
+2. Set **Start** to :code:`2021-05-01` and **End** to :code:`2021-08-31`.
+3. Leave the **Look-back (days)** at 0, so alerts that an earlier period already reported are not searched for. With no earlier period, every alert in the window is kept.
+4. Select **Add period**.
+
+The new period is listed with its search window.
+
+.. thumbnail:: ../_images/workflows/pyeo_forest_alerts/val_period.png
+    :title: Define a review period
+    :group: pyeo-validation
+
+7.4 Step 3 – Add the PyEO alerts as a source
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1. Select **Add source**.
@@ -854,25 +879,7 @@ The alerts are previewed on the map. Orange marks confirmed (high-confidence) al
    "total_changes ... first_change_date_above_threshold". Check the hint text with the
    module developers; this article follows the bands shown in the screen captures.
 
-7.4 Steps 3 and 4 – Optional layers and review period
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-In step 3, you can add extra imagery or reference layers to help the review. This step is optional and is not used in this tutorial.
-
-In step 4, define the period of alerts to review.
-
-1. Select **New period**.
-2. Set **Start** to :code:`2021-05-01` and **End** to :code:`2021-08-31`.
-3. Leave the **Look-back (days)** at 0, so alerts that an earlier period already reported are not searched for. With no earlier period, every alert in the window is kept.
-4. Select **Add period**.
-
-The new period is listed with its search window.
-
-.. thumbnail:: ../_images/workflows/pyeo_forest_alerts/val_period.png
-    :title: Define a review period
-    :group: pyeo-validation
-
-7.5 Step 5 – Download and harmonize
+7.5 Step 4 – Download and harmonize
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The app downloads each alert source for the period and aligns it on a common grid, the *project grid*, so that sources can be compared.
@@ -891,7 +898,7 @@ When the transfer finishes, the source status changes to **Ready**. Select the i
     :title: Download and harmonize the alert source
     :group: pyeo-validation
 
-7.6 Step 6 – Integrate and vectorize
+7.6 Step 5 – Integrate & vectorize
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The app combines the downloaded sources, skips pixels that an earlier period already reported, and groups neighbouring alert pixels into clusters. Each cluster becomes an alert polygon that you can review.
@@ -905,6 +912,11 @@ The app combines the downloaded sources, skips pixels that an earlier period alr
 .. thumbnail:: ../_images/workflows/pyeo_forest_alerts/val_integrate.png
     :title: Group alert pixels into alert polygons
     :group: pyeo-validation
+
+7.6 Step 6 – Additional layers
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In step 6, you can add extra imagery or reference layers to help the review. This step is optional and is not used in this tutorial.
 
 7.7 Step 7 – Prepare a questionnaire
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
