@@ -570,7 +570,7 @@ In the following image, we displayed:
 
 -   The current recipe (**1**) using the class colors in categorical mode.
 -   The current image (what you are classifying) (**2**) using the NIR,RED,SWIR1 band combination.
--   The extra visual dataset NICFI Planet Lab data (**3**) from 2021.
+-   The extra visual dataset NICFI Planet Lab data (**3**) from 2021. NICFI data are no longer available, as the `NICFI Satellite Data Program ended <https://www.nicfi.no/?p=16664>`__ in 2025: use another layer, such as Google Satellite or a Planet account of your own.
 
 The number (4) indicates a cluster of existing training points. Zoom in and they will be displayed as markers using the color of the class they mark (**5**).
 

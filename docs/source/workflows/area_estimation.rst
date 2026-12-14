@@ -656,6 +656,10 @@ First, let's become familiar with the SEPAL interface. In the upper-right corner
 
     Available base layers include SEPAL (minimal dark SEPAL default layer), Google Satellite, and Planet NICFI composites.
 
+.. warning::
+
+    The `NICFI Satellite Data Program ended <https://www.nicfi.no/?p=16664>`__ on 23 January 2025, and free access to the NICFI Planet basemaps was discontinued at the end of March 2025. The Planet NICFI composites are therefore no longer available as a base layer: use **Google Satellite** (or another high-resolution layer) instead to follow this example.
+
 We will use the Planet NICFI composites for this example. The composites are available in either RGB or false color infrared (CIR). Composites are available monthly after September 2020 and for every 6 months prior from 2015.
 
 -   Select RGB, Jun 2019 (6 months).
@@ -1049,6 +1053,10 @@ Now, we'll create training data. First, let's pull up the correct imagery. Choos
 -   SEPAL (Minimal dark SEPAL default layer)
 -   Google Satellite
 -   Planet NICFI composites
+
+.. warning::
+
+    The `NICFI Satellite Data Program ended <https://www.nicfi.no/?p=16664>`__ on 23 January 2025, and free access to the NICFI Planet basemaps was discontinued at the end of March 2025. The Planet NICFI composites are therefore no longer available as a base layer: use **Google Satellite** (or another high-resolution layer) instead to follow this example.
 
 We will use the Planet NICFI composites for this example. The composites are available in either RGB or false color infrared (CIR). Composites are available monthly after September 2020 and for every six months prior through 2015. Select **Dec 2015** (six months). Both RGB and CIR will be useful, so choose whichever you prefer. You can also select **Show labels** to enable labels that can help you orient yourself in the landscape. You will need to switch between this **Dec 2015** data and the **Dec 2020** data to find stable areas and changed areas.
 

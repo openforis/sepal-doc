@@ -17,6 +17,14 @@ DOCNAMES = {
     "cookbook/time_series",
     "feature/tasks",
     "feature/aoi_selector",
+    "index",
+    "setup/index",
+    "setup/nicfi",
+    "setup/presentation",
+    "modules/dwn/alert_module",
+    "modules/dwn/clip-time-series",
+    "modules/dwn/planet_order",
+    "workflows/area_estimation",
 }
 
 # Absolute links to this documentation are internal links, even with a scheme.

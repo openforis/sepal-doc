@@ -6,7 +6,7 @@ In this section of the documentation, learn how to:
 
 -   `register to SEPAL <https://docs.sepal.io/en/latest/setup/register.html>`__
 -   `use GEE with SEPAL <https://docs.sepal.io/en/latest/setup/gee.html>`__
--   `use NICFI-PlanetLab data <https://docs.sepal.io/en/latest/setup/nicfi.html>`__
+-   `use NICFI-PlanetLab data <https://docs.sepal.io/en/latest/setup/nicfi.html>`__ (the NICFI program has ended; kept for reference)
 -   `exchange files with SEPAL <https://docs.sepal.io/en/latest/setup/filezilla.html>`__
 -   `manage your resources <https://docs.sepal.io/en/latest/setup/resource.html>`__
 -   :doc:`choose where to store files in a session <session_storage>`

@@ -4,8 +4,10 @@ Use NICFI–PlanetLab data
 
 .. warning::
 
-    **Deprecated:** the NICFI Satellite Data Program ended on April 1, 2025, and
-    the connection between SEPAL and Planet NICFI is no longer available. The
+    **Deprecated:** the `NICFI Satellite Data Program ended <https://www.nicfi.no/?p=16664>`__
+    on 23 January 2025, free access to the NICFI Planet basemaps was discontinued at
+    the end of March 2025, and the connection between SEPAL and Planet NICFI is no
+    longer available. The
     instructions in this article are obsolete and are kept for reference only.
     For more information on the program and its discontinuation, see the
     `Planet Tropical Forest Observatory <https://www.planet.com/tropical-forest-observatory/>`__.

@@ -67,10 +67,10 @@ Getting started
 
         Register with Google Earth Engine (GEE) and connect your account to SEPAL.
 
-    .. grid-item-card:: :fas:`plug` Connect to NICFI–PlanetLab imagery
+    .. grid-item-card:: :fas:`plug` NICFI–PlanetLab imagery (program ended)
         :link: setup/nicfi.html
 
-        Sign up to use Norway’s International Climate and Forests Initiative (NICFI) – PlanetLab data and connect your account to GEE.
+        The Satellite Data Program of Norway’s International Climate and Forests Initiative (NICFI) ended in 2025: free access to NICFI–PlanetLab data is no longer available.
 
 .. line-break::
 
