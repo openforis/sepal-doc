@@ -165,7 +165,7 @@ In order to create a CCDC asset based on underlying radar time series, you need 
 Planet data
 """""""""""
 
-For the creation of a CCDC asset based on *Planet* data, you have the choice of either selecting **Planet custom basemaps** (including NICFI Level 1 data) or **Planet daily imagery**.
+For the creation of a CCDC asset based on *Planet* data, you have the choice of either selecting **Planet custom basemaps** or **Planet daily imagery**.
 
 .. thumbnail:: ../_images/cookbook/ccdc_asset/sensor_selection_planet.png
     :title: Sensor selection – Planet
@@ -177,15 +177,13 @@ For the creation of a CCDC asset based on *Planet* data, you have the choice of 
 
 In both cases, the data already needs to reside within GEE as an *ImageCollection asset* (whose ID needs to be present in the respective field).
 
-In case you want to use *NICFI Level-1 basemaps*, use already existing assets within GEE, given that you enabled the access feature (see `this article <https://docs.sepal.io/en/latest/setup/nicfi.html>`_). The NICFI Level-1 assets are organized by continent and have the following asset IDs:
+.. warning::
 
--   projects/planet-nicfi/assets/basemaps/africa
--   projects/planet-nicfi/assets/basemaps/asia
--   projects/planet-nicfi/assets/basemaps/americas
+    The `NICFI Satellite Data Program ended <https://www.nicfi.no/?p=16664>`__ on 23 January 2025, and free access to the NICFI Planet basemaps was discontinued at the end of March 2025. The NICFI Level-1 basemap assets in GEE (:code:`projects/planet-nicfi/assets/basemaps/africa`, :code:`.../asia` and :code:`.../americas`) can therefore no longer be used: you will need your own Planet data in GEE to create a CCDC asset from Planet imagery.
 
 .. tip::
 
-    For data ordered through the Planet API (i.e. daily imagery or custom basemaps other than NICFI Level 1 data), you can specify GEE as the download location.
+    For data ordered through the Planet API (i.e. daily imagery or custom basemaps), you can specify GEE as the download location.
 
 Using CCDC with Planet has not been explored widely, so the optimal selection of the breakpoint bands depends on testing it out. However, in accordance with Landsat-based analysis, we suggest using the green, red and near-infrared (NIR) bands to get started.
 

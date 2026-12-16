@@ -98,11 +98,15 @@ In the :guilabel:`SRC` tab, select the imagery the time series is built from. Th
 -   :guilabel:`Radar`: :guilabel:`S1`, the **Sentinel-1** C-band SAR collection (Sentinel-1A and Sentinel-1B).
 -   :guilabel:`Planet`: select one of the Planet collections:
 
-    -   :guilabel:`NICFI basemaps`: the **NICFI Planet basemaps** (level 1 composites) over the tropics.
+    -   :guilabel:`NICFI basemaps`: the **NICFI Planet basemaps** (level 1 composites) over the tropics. As the NICFI program has ended, this option no longer gives access to the basemaps (see the warning below).
     -   :guilabel:`Custom basemaps`: your own image collection of **Planet basemaps** (level 1 composites).
     -   :guilabel:`Daily imagery`: your own image collection of **daily Planet imagery** (level 2).
 
     For **Custom basemaps** and **Daily imagery**, enter the ID of the GEE image collection in the **Earth Engine asset ID** field.
+
+    .. warning::
+
+        The `NICFI Satellite Data Program ended <https://www.nicfi.no/?p=16664>`__ on 23 January 2025, and free access to the NICFI Planet basemaps was discontinued at the end of March 2025. The :guilabel:`NICFI basemaps` option is still displayed in SEPAL, but you will need your own Planet data in GEE (:guilabel:`Custom basemaps` or :guilabel:`Daily imagery`) to build a time series from Planet imagery.
 
 Datasets with no imagery in the selected dates are grayed out (unless already selected).
 

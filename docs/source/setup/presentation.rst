@@ -128,7 +128,7 @@ You should now see many options in the centre of the screen:
 
 -   **Optical mosaic**: Create a mosaic using Landsat and/or Sentinel-2 data (for guidance, see **Exercise 1.2**).
 -   **Radar mosaic**: Create a mosaic using Sentinel-1 data.
--   **Planet mosaic**: Create a mosaic using NICFI–Planet basemaps (if you have permission from NICFI-Planet).
+-   **Planet mosaic**: Create a mosaic using your own Planet data in GEE (free NICFI–Planet basemaps are no longer available since the end of the NICFI program in 2025).
 -   **Classification**: Use a random forest model to classify images from SEPAL or GEE (for guidance, see **Module 2**).
 -   **Time series**: Download time series information to your SEPAL storage.
 -   **CCDC**: Create a Continuous Change Detection and Classification (CCDC) asset from a time series.
