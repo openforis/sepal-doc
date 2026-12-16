@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  sepal-doc\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 13:18+0000\n"
+"POT-Creation-Date: 2026-12-16 15:07+0000\n"
 "PO-Revision-Date: 2024-03-07 08:56+0000\n"
 "Last-Translator: \n"
 "Language: ar_SA\n"
@@ -1106,7 +1106,11 @@ msgid ""
 msgstr ""
 
 #: ../../source/cookbook/classification.rst:573
-msgid "The extra visual dataset NICFI Planet Lab data (**3**) from 2021."
+msgid ""
+"The extra visual dataset NICFI Planet Lab data (**3**) from 2021. NICFI "
+"data are no longer available, as the `NICFI Satellite Data Program ended "
+"<https://www.nicfi.no/?p=16664>`__ in 2025: use another layer, such as "
+"Google Satellite or a Planet account of your own."
 msgstr ""
 
 #: ../../source/cookbook/classification.rst:575
@@ -3408,5 +3412,8 @@ msgstr ""
 #~ "frame will be displayed in green, "
 #~ "as shown in the second image "
 #~ "below."
+#~ msgstr ""
+
+#~ msgid "The extra visual dataset NICFI Planet Lab data (**3**) from 2021."
 #~ msgstr ""
 

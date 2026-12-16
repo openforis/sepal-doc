@@ -9,11 +9,7 @@ This dasboard application, based on the `SEPAL-UI <https://sepal-ui.readthedocs.
 
 .. attention::
 
-    To start this module, you need a Planet account with access to Planet mosaics, and you need to `connect your GEE account to SEPAL <https://docs.sepal.io/en/latest/setup/gee.html#connection-between-gee-and-sepal>`_.
-
-.. warning::
-
-    The `NICFI Satellite Data Program ended <https://www.nicfi.no/?p=16664>`__ on 23 January 2025, and free access to the NICFI Planet basemaps was discontinued at the end of March 2025. The NICFI mosaics can no longer be ordered with this module: only the mosaics available with your own Planet account are listed. In the current version of the module, they are listed under the **NICFI monthly** heading.
+    To start this module, `sign up for NICFI <https://docs.sepal.io/en/latest/setup/nicfi.html#access-nicfi-through-gee>`_ and `connect your GEE account to SEPAL <https://docs.sepal.io/en/latest/setup/gee.html#connection-between-gee-and-sepal>`_.
 
 On the landing page of our module, in the lower left of the window, you will find three buttons:
 

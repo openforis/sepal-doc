@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  sepal-doc\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 13:18+0000\n"
+"POT-Creation-Date: 2026-12-16 15:07+0000\n"
 "PO-Revision-Date: 2024-03-07 08:57+0000\n"
 "Last-Translator: \n"
 "Language: it_IT\n"
@@ -256,7 +256,8 @@ msgstr ""
 #: ../../source/cookbook/time_series.rst:101
 msgid ""
 ":guilabel:`NICFI basemaps`: the **NICFI Planet basemaps** (level 1 "
-"composites) over the tropics."
+"composites) over the tropics. As the NICFI program has ended, this option"
+" no longer gives access to the basemaps (see the warning below)."
 msgstr ""
 
 #: ../../source/cookbook/time_series.rst:102
@@ -277,13 +278,23 @@ msgid ""
 "image collection in the **Earth Engine asset ID** field."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:107
+#: ../../source/cookbook/time_series.rst:109
+msgid ""
+"The `NICFI Satellite Data Program ended "
+"<https://www.nicfi.no/?p=16664>`__ on 23 January 2025, and free access to"
+" the NICFI Planet basemaps was discontinued at the end of March 2025. The"
+" :guilabel:`NICFI basemaps` option is still displayed in SEPAL, but you "
+"will need your own Planet data in GEE (:guilabel:`Custom basemaps` or "
+":guilabel:`Daily imagery`) to build a time series from Planet imagery."
+msgstr ""
+
+#: ../../source/cookbook/time_series.rst:111
 msgid ""
 "Datasets with no imagery in the selected dates are grayed out (unless "
 "already selected)."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:109
+#: ../../source/cookbook/time_series.rst:113
 msgid ""
 "In the advanced view (select :guilabel:`More`), you can also select one "
 "of your **Classification** recipes in the optional **Classification** "
@@ -292,26 +303,26 @@ msgid ""
 "value) become available as bands in the chart and in the retrieve panel."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:116
+#: ../../source/cookbook/time_series.rst:120
 msgid "Pre-processing"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:118
+#: ../../source/cookbook/time_series.rst:122
 msgid ""
 "The :guilabel:`PRC` tab defines how the images are corrected and masked "
 "before they are added to the time series. Its content depends on the "
 "**Type** selected in the :guilabel:`SRC` tab."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:122
+#: ../../source/cookbook/time_series.rst:126
 msgid "This step is optional; default values are set for every type of data."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:125
+#: ../../source/cookbook/time_series.rst:129
 msgid "Optical"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:127
+#: ../../source/cookbook/time_series.rst:131
 msgid ""
 "For optical data, the panel is a simplified version of the `Composite "
 "<optical_mosaic.html#composite>`__ panel of the **Optical mosaic** "
@@ -321,33 +332,33 @@ msgid ""
 ":guilabel:`Less` to hide them again)."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:131
+#: ../../source/cookbook/time_series.rst:135
 msgid "By default, SEPAL applies:"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:133
+#: ../../source/cookbook/time_series.rst:137
 msgid "Corrections: **None** (top-of-atmosphere reflectance is used)"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:134
+#: ../../source/cookbook/time_series.rst:138
 msgid "Cloud masking: **Moderate**"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:135
+#: ../../source/cookbook/time_series.rst:139
 msgid "Snow/ice masking: **On**"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:141
+#: ../../source/cookbook/time_series.rst:145
 msgid "**Corrections**"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:143
+#: ../../source/cookbook/time_series.rst:147
 msgid ""
 ":guilabel:`SR`: Uses the atmospherically corrected surface reflectance of"
 " the scenes instead of the top-of-atmosphere (TOA) reflectance."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:144
+#: ../../source/cookbook/time_series.rst:148
 msgid ""
 ":guilabel:`BRDF`: Corrects for bidirectional reflectance distribution "
 "function (BRDF) effects. In the advanced view, the **BRDF Multiplier** "
@@ -355,39 +366,39 @@ msgid ""
 "stronger the correction (default **4**)."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:145
+#: ../../source/cookbook/time_series.rst:149
 msgid ""
 ":guilabel:`Calibrate`: Calibrates the bands to improve the consistency "
 "between sensors. In a time series, calibration is always applied when "
 "**SR** is not selected."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:147
+#: ../../source/cookbook/time_series.rst:151
 msgid "**Cloud masking**"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:149
+#: ../../source/cookbook/time_series.rst:153
 msgid "In the simple view, choose a preset:"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:151
+#: ../../source/cookbook/time_series.rst:155
 msgid ":guilabel:`Moderate`: Standard cloud masking."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:152
+#: ../../source/cookbook/time_series.rst:156
 msgid ""
 ":guilabel:`Aggressive`: Uses the same algorithms with stricter "
 "thresholds. It masks more clouds, but may also mask built-up areas and "
 "other bright features."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:153
+#: ../../source/cookbook/time_series.rst:157
 msgid ""
 ":guilabel:`Custom`: Automatically selected when you fine-tune the "
 "individual cloud-masking algorithms in the advanced view."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:155
+#: ../../source/cookbook/time_series.rst:159
 msgid ""
 "In the advanced view, you can add and configure the individual cloud-"
 "masking algorithms (**SEPAL Cloud Score**, **S2 Cloud Score+**, **S2 "
@@ -399,52 +410,52 @@ msgid ""
 "mosaic** recipe."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:157
+#: ../../source/cookbook/time_series.rst:161
 msgid "**Sentinel-2 overlap (advanced view)**"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:159
+#: ../../source/cookbook/time_series.rst:163
 msgid ""
 "Shown only when Sentinel-2 is selected. Sentinel-2 acquisitions overlap "
 "both between orbits and between neighbouring tiles, which can result in "
 "duplicated observations."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:161
+#: ../../source/cookbook/time_series.rst:165
 msgid ""
 "**Orbit overlap**: :guilabel:`Keep` the overlap between Sentinel-2 orbits"
 " or :guilabel:`Remove` it. Defaults to **Keep**."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:162
+#: ../../source/cookbook/time_series.rst:166
 msgid ""
 "**Tile overlap**: :guilabel:`Keep` the overlap between Sentinel-2 tiles, "
 ":guilabel:`Quick remove` most of it, or :guilabel:`Remove` all of it. "
 "Defaults to **Quick remove**."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:164
+#: ../../source/cookbook/time_series.rst:168
 msgid "**Snow/ice masking (advanced view)**"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:166
+#: ../../source/cookbook/time_series.rst:170
 msgid ""
 ":guilabel:`On`: Masks snow. This tends to leave some pixels with shadowy "
 "snow."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:167
+#: ../../source/cookbook/time_series.rst:171
 msgid ""
 ":guilabel:`Off`: Doesn't mask snow. Note that some clouds might get "
 "misclassified as snow; therefore, disabling snow masking might lead to "
 "cloud artifacts."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:170
+#: ../../source/cookbook/time_series.rst:174
 msgid "Radar"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:172
+#: ../../source/cookbook/time_series.rst:176
 msgid ""
 "For radar data, the panel contains the same options as the `Options "
 "<radar_mosaic.html#options>`__ panel of the **Radar mosaic** recipe "
@@ -453,41 +464,41 @@ msgid ""
 " article for a description of each option."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:176
+#: ../../source/cookbook/time_series.rst:180
 msgid ""
 "The defaults differ from the radar mosaic recipe, to keep each "
 "acquisition close to the original data:"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:178
+#: ../../source/cookbook/time_series.rst:182
 msgid "Orbits: **Ascending** and **Descending**"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:179
+#: ../../source/cookbook/time_series.rst:183
 msgid "Geometric correction: **Ellipsoid**"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:180
+#: ../../source/cookbook/time_series.rst:184
 msgid "Spatial speckle filter: **None**"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:181
+#: ../../source/cookbook/time_series.rst:185
 msgid "Multitemporal speckle filter: **None**"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:182
+#: ../../source/cookbook/time_series.rst:186
 msgid "Outlier removal: **None**"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:185
+#: ../../source/cookbook/time_series.rst:189
 msgid "Planet"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:187
+#: ../../source/cookbook/time_series.rst:191
 msgid "For Planet data, the panel contains the following options:"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:189
+#: ../../source/cookbook/time_series.rst:193
 msgid ""
 "**Cloud masking**: Planet composites already remove clouds. Use this "
 "slider to remove additional clouds: the higher the value, the more pixels"
@@ -495,14 +506,14 @@ msgid ""
 "Defaults to **85%**."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:190
+#: ../../source/cookbook/time_series.rst:194
 msgid ""
 "**Cloud buffering**: :guilabel:`None`, :guilabel:`Moderate` (an "
 "additional **120 m** around each larger cloud) or :guilabel:`Aggressive` "
 "(an additional **600 m**). Defaults to **None**."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:191
+#: ../../source/cookbook/time_series.rst:195
 msgid ""
 "**Histogram matching** (only shown for **Daily imagery**): "
 ":guilabel:`Enabled` normalizes the images using histogram matching. This "
@@ -511,28 +522,28 @@ msgid ""
 "level. Defaults to **Disabled**."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:194
+#: ../../source/cookbook/time_series.rst:198
 msgid "Analysis"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:196
+#: ../../source/cookbook/time_series.rst:200
 msgid ""
 "Once all the parameters are set, you can plot the time series of a pixel "
 "using the :btn:`<fa-solid fa-chart-area>` button in the upper-right "
 "corner of the map."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:200
+#: ../../source/cookbook/time_series.rst:204
 msgid ""
 "The button is only enabled when the parameters are complete. If it is "
 "disabled, check your parameters, as some might be missing."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:203
+#: ../../source/cookbook/time_series.rst:207
 msgid "Plot"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:205
+#: ../../source/cookbook/time_series.rst:209
 msgid ""
 "Select :btn:`<fa-solid fa-chart-area>` to start the plotting tool. Move "
 "the pointer to the main map; the pointer will be transformed into a :icon"
@@ -540,21 +551,21 @@ msgid ""
 "of this specific location in a pop-up window."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:207
+#: ../../source/cookbook/time_series.rst:211
 msgid ""
 "The coordinates of the selected point are displayed in the header of the "
 "window. Select :btn:`<fa-solid fa-copy>` next to them to copy them to the"
 " clipboard."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:208
+#: ../../source/cookbook/time_series.rst:212
 msgid ""
 "Select the band or index to display in the dropdown list in the upper-"
 "left corner. The available bands are the same as in the **Retrieve** "
 "panel (see `Bands to retrieve`_)."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:209
+#: ../../source/cookbook/time_series.rst:213
 msgid ""
 "On the chart, each dot represents one valid observation (i.e. one that "
 "was not masked by the pre-processing). Hover over a dot to display its "
@@ -563,13 +574,13 @@ msgid ""
 "**VH** by 100, and **ratio_VV_VH** by 1,000."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:210
+#: ../../source/cookbook/time_series.rst:214
 msgid ""
 "Drag the handles of the range selector below the chart to zoom in on a "
 "period."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:211
+#: ../../source/cookbook/time_series.rst:215
 msgid ""
 "Select :btn:`<fa-solid fa-download> Export CSV` in the lower-left corner "
 "to download the observations of the selected band as a :code:`.csv` file,"
@@ -578,11 +589,11 @@ msgid ""
 " the values as displayed on the chart."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:213
+#: ../../source/cookbook/time_series.rst:217
 msgid "Select :guilabel:`Close` (or press :kbd:`Esc`) to close the window."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:221
+#: ../../source/cookbook/time_series.rst:225
 msgid ""
 "The plot retrieves the information from GEE on the fly. Depending on the "
 "number of observations and the selected pre-processing parameters, this "
@@ -591,17 +602,17 @@ msgid ""
 "observations** is displayed."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:224
+#: ../../source/cookbook/time_series.rst:228
 msgid "Retrieve"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:228
+#: ../../source/cookbook/time_series.rst:232
 msgid ""
 "You cannot retrieve a time series to your SEPAL workspace without a small"
 " computation quota. If you are a new user, see :doc:`../setup/resource`."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:230
+#: ../../source/cookbook/time_series.rst:234
 msgid ""
 "In the upper-right corner, select the :btn:`<fa-solid fa-cloud-arrow-"
 "down>` button to open the **Retrieve** panel, where you can select the "
@@ -609,18 +620,18 @@ msgid ""
 " workspace**."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:237
+#: ../../source/cookbook/time_series.rst:241
 msgid "Bands to retrieve"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:239
+#: ../../source/cookbook/time_series.rst:243
 msgid ""
 "Select one or more bands or indexes to export in **Bands to retrieve**. "
 "Each band is exported to its own folder (see `Access`_). The available "
 "bands depend on the **Type** selected in the :guilabel:`SRC` tab:"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:241
+#: ../../source/cookbook/time_series.rst:245
 msgid ""
 "**Optical**: the spectral bands of the selected datasets (e.g. **blue**, "
 "**green**, **red**, **nir**, **swir1**, **swir2**) and the spectral "
@@ -628,25 +639,25 @@ msgid ""
 "full list, see :doc:`../feature/optical_bands`."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:242
+#: ../../source/cookbook/time_series.rst:246
 msgid ""
 "**Radar**: **VV**, **VH**, **ratio_VV_VH** and **orbit**. For more "
 "information, see :doc:`../feature/radar_bands`."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:243
+#: ../../source/cookbook/time_series.rst:247
 msgid ""
 "**Planet**: **blue**, **green**, **red** and **nir**, and the indexes "
 "**ndvi**, **ndwi**, **evi**, **evi2** and **savi**."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:245
+#: ../../source/cookbook/time_series.rst:249
 msgid ""
 "If a **Classification** recipe is selected in the :guilabel:`SRC` tab, "
 "the class probability bands (or the regression band) are also available."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:249
+#: ../../source/cookbook/time_series.rst:253
 msgid ""
 "There is no fixed rule to the band selection. Each index is more adapted "
 "to a set of analyses in a defined biome. The knowledge of the study area,"
@@ -654,11 +665,11 @@ msgid ""
 "will improve the quality of downstream analysis."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:252
+#: ../../source/cookbook/time_series.rst:256
 msgid "Scale"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:254
+#: ../../source/cookbook/time_series.rst:258
 msgid ""
 "You can set a custom scale for exportation by selecting a value in metres"
 " (m). The default is **30 m**. Note that requesting a smaller resolution "
@@ -667,11 +678,11 @@ msgid ""
 "just its size."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:257
+#: ../../source/cookbook/time_series.rst:261
 msgid "Additional outputs"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:259
+#: ../../source/cookbook/time_series.rst:263
 msgid ""
 "Select :guilabel:`SITS files` to also create, for every acquisition date,"
 " a :code:`.vrt` file that can be read as a data cube by the `sits R "
@@ -679,73 +690,73 @@ msgid ""
 " default."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:262
+#: ../../source/cookbook/time_series.rst:266
 msgid "Destination"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:264
+#: ../../source/cookbook/time_series.rst:268
 msgid ""
 "**Workspace path**: the destination folder in your SEPAL workspace. By "
 "default, :code:`downloads/<recipe name>`, or :code:`downloads/<project "
 "name>/<recipe name>` if the recipe belongs to a project."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:265
+#: ../../source/cookbook/time_series.rst:269
 msgid ""
 "**Filename prefix**: added to the name of every exported file. By "
 "default, the recipe name."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:267
+#: ../../source/cookbook/time_series.rst:271
 msgid "Select :guilabel:`More` to show additional export settings:"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:269
+#: ../../source/cookbook/time_series.rst:273
 msgid ""
 "**Tile size**: the AOI is split into tiles of this size, in degrees "
 "(default **2**). Each tile is exported in its own folder."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:270
+#: ../../source/cookbook/time_series.rst:274
 msgid ""
 "**Shard size**: the size, in pixels, of the pieces GEE breaks the image "
 "into for processing (default **256**)."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:271
+#: ../../source/cookbook/time_series.rst:275
 msgid ""
 "**File dimensions multiple**: the maximum size of each exported file, as "
 "a multiple of the shard size (default **2**, i.e. files of up to 512 x "
 "512 pixels)."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:272
+#: ../../source/cookbook/time_series.rst:276
 msgid ""
 "**CRS** and **CRS transform**: the coordinate reference system and, "
 "optionally, the affine transform of the exported images."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:274
+#: ../../source/cookbook/time_series.rst:278
 msgid ""
 "The default values are suitable in most cases; reduce the tile or shard "
 "size if the export runs out of memory."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:276
+#: ../../source/cookbook/time_series.rst:280
 msgid "Select :guilabel:`Retrieve` to start the export process."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:279
+#: ../../source/cookbook/time_series.rst:283
 msgid "Exportation status"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:281
+#: ../../source/cookbook/time_series.rst:285
 msgid ""
 "Follow the export in the **Tasks** tab (lower-left corner). For more "
 "information, see :doc:`../feature/tasks`."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:283
+#: ../../source/cookbook/time_series.rst:287
 #, python-format
 msgid ""
 "The progress of a time series is reported tile by tile (e.g. "
@@ -753,25 +764,25 @@ msgid ""
 "tile 1 out of 3...` when the files of a tile are being stacked."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:286
+#: ../../source/cookbook/time_series.rst:290
 msgid "Access"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:288
+#: ../../source/cookbook/time_series.rst:292
 msgid ""
 "Once the export is complete, you can access the data in your SEPAL "
 "folders. By default, the data are stored in the :code:`downloads` folder "
 "using the following format:"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:323
+#: ../../source/cookbook/time_series.rst:327
 msgid ""
 "Understanding how images are stored in a time series is only required if "
 "you want to manually use them. The SEPAL applications are bound to this "
 "tiling system and can digest the information for you."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:325
+#: ../../source/cookbook/time_series.rst:329
 msgid ""
 "The data are stored in a folder named after the recipe, with one sub-"
 "folder per retrieved band (e.g. :code:`ndvi`). As GEE cannot export an "
@@ -780,14 +791,14 @@ msgid ""
 ":code:`stack.vrt` files:"
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:327
+#: ../../source/cookbook/time_series.rst:331
 msgid ""
 "**Tiles**: the AOI is divided into tiles of the selected **Tile size** (2"
 " degrees by default). Each tile is stored in a folder named with its "
 "number, starting at :code:`0`."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:328
+#: ../../source/cookbook/time_series.rst:332
 msgid ""
 "**Chunks**: in each tile, the time period is divided into chunks of 3 "
 "months, stored in :code:`chunk-<start date>_<end date>` folders. Periods "
@@ -798,7 +809,7 @@ msgid ""
 "acquisitions from the same day are merged using their median."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:329
+#: ../../source/cookbook/time_series.rst:333
 msgid ""
 "**Stacks**: in each tile, one :code:`tile-<gee tile id>/stack.vrt` file "
 "gathers the files of all chunks for one GEE tile, covering the full time "
@@ -806,13 +817,13 @@ msgid ""
 "them."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:330
+#: ../../source/cookbook/time_series.rst:334
 msgid ""
 "**Dates**: the :code:`dates.csv` file lists all the observation dates of "
 "the tile in chronological order, matching the bands of :code:`stack.vrt`."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:331
+#: ../../source/cookbook/time_series.rst:335
 msgid ""
 "**SITS files** (only if selected in `Additional outputs`_): the "
 ":code:`sits` folder contains, for each tile, one :code:`.vrt` file per "
@@ -822,19 +833,19 @@ msgid ""
 " they can be loaded as one multi-band cube."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:335
+#: ../../source/cookbook/time_series.rst:339
 msgid ""
 "The dates contained in :code:`dates.csv` can differ from one tile to "
 "another, due to data availability and pre-processing filters."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:339
+#: ../../source/cookbook/time_series.rst:343
 msgid ""
 "The full folder, with all its files, is required to read the :code:`.vrt`"
 " files."
 msgstr ""
 
-#: ../../source/cookbook/time_series.rst:343
+#: ../../source/cookbook/time_series.rst:347
 msgid ""
 "Now that you have exported the time series to your SEPAL workspace, it "
 "can be downloaded to your computer using `file exchange options "
@@ -1910,5 +1921,11 @@ msgstr ""
 #~ " `FileZilla <../setup.filezilla.html>`__ or used"
 #~ " in one of our `Time-series "
 #~ "analysis modules <../modules/time-series.html>`__."
+#~ msgstr ""
+
+#~ msgid ""
+#~ ":guilabel:`NICFI basemaps`: the **NICFI Planet"
+#~ " basemaps** (level 1 composites) over "
+#~ "the tropics."
 #~ msgstr ""
 

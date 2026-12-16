@@ -84,10 +84,6 @@ Requirements:
 -   a GEE account connected to SEPAL; and
 -   for the *Planet* images of the Analysis timeline, access to the Planet NICFI (Norway's International Climate and Forest Initiative) tropical mosaics in GEE.
 
-.. warning::
-
-    The `NICFI Satellite Data Program ended <https://www.nicfi.no/?p=16664>`__ on 23 January 2025, and free access to the NICFI Planet basemaps was discontinued at the end of March 2025. Unless your GEE account still has access to the NICFI mosaics, *Planet* is greyed out in the **Image sources** menu of the Analysis timeline; the other image sources are not affected.
-
 To start the app, go to the SEPAL **Apps** dashboard and select **Alert analysis module**.
 
 The app runs in your SEPAL session and keeps your projects in your SEPAL home, under ``module_results/deforestation_alerts/``.

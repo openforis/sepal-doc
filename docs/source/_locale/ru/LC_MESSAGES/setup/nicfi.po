@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  sepal-doc\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-13 11:34+0000\n"
+"POT-Creation-Date: 2026-12-16 15:07+0000\n"
 "PO-Revision-Date: 2024-03-07 08:59+0000\n"
 "Last-Translator: \n"
 "Language: ru_RU\n"
@@ -14,7 +14,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: ../../source/setup/nicfi.rst:2
 msgid "Use NICFI–PlanetLab data"
@@ -26,37 +26,39 @@ msgstr ""
 
 #: ../../source/setup/nicfi.rst:7
 msgid ""
-"**Deprecated:** the NICFI Satellite Data Program ended on April 1, 2025, "
-"and the connection between SEPAL and Planet NICFI is no longer available."
-" The instructions in this article are obsolete and are kept for reference"
-" only. For more information on the program and its discontinuation, see "
+"**Deprecated:** the `NICFI Satellite Data Program ended "
+"<https://www.nicfi.no/?p=16664>`__ on 23 January 2025, free access to the"
+" NICFI Planet basemaps was discontinued at the end of March 2025, and the"
+" connection between SEPAL and Planet NICFI is no longer available. The "
+"instructions in this article are obsolete and are kept for reference "
+"only. For more information on the program and its discontinuation, see "
 "the `Planet Tropical Forest Observatory <https://www.planet.com/tropical-"
 "forest-observatory/>`__."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:13
+#: ../../source/setup/nicfi.rst:15
 msgid "In this article, learn how to:"
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:15
+#: ../../source/setup/nicfi.rst:17
 msgid "sign up for NICFI imagery"
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:16
+#: ../../source/setup/nicfi.rst:18
 msgid "access NICFI through GEE"
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:20
+#: ../../source/setup/nicfi.rst:22
 msgid ""
 "Adapted from "
 "`<https://developers.planet.com/docs/integrations/gee/nicfi>`_."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:23
+#: ../../source/setup/nicfi.rst:25
 msgid "Overview"
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:25
+#: ../../source/setup/nicfi.rst:27
 msgid ""
 "Through Norway’s International Climate and Forests Initiative (NICFI), "
 "anyone can access Planet’s high-resolution, analysis-ready mosaics of the"
@@ -65,41 +67,41 @@ msgid ""
 "development."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:27
+#: ../../source/setup/nicfi.rst:29
 msgid ""
 "In support of NICFI’s mission, you can use this data for a number of "
 "purposes, such as:"
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:29
+#: ../../source/setup/nicfi.rst:31
 msgid ""
 "advancing scientific research about the world’s tropical forests and the "
 "critical services they provide;"
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:30
+#: ../../source/setup/nicfi.rst:32
 msgid ""
 "implementing and improving policies for sustainable forest management and"
 " land use in developing tropical forest countries and jurisdictions;"
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:31
+#: ../../source/setup/nicfi.rst:33
 msgid "increasing transparency and accountability in the tropics;"
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:32
+#: ../../source/setup/nicfi.rst:34
 msgid ""
 "protecting and improving the rights of Indigenous Peoples and local "
 "communities in tropical forest countries; and"
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:33
+#: ../../source/setup/nicfi.rst:35
 msgid ""
 "innovating solutions towards reducing pressure on forests from global "
 "commodities and financial markets."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:35
+#: ../../source/setup/nicfi.rst:37
 msgid ""
 "The NICFI and Planet Basemaps for Tropical Forest Monitoring are now "
 "available in Google Earth Engine (GEE) and SEPAL for easy processing. In "
@@ -107,84 +109,84 @@ msgid ""
 "basemaps."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:37
+#: ../../source/setup/nicfi.rst:39
 msgid "The first step is to make sure you have a GEE account."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:39
+#: ../../source/setup/nicfi.rst:41
 msgid ""
 "If you don’t have a GEE account, register by following `this tutorial "
 "<setup/register.html#sign-up-to-gee>`__."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:42
+#: ../../source/setup/nicfi.rst:44
 msgid "Sign up for NICFI imagery"
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:44
+#: ../../source/setup/nicfi.rst:46
 msgid ""
 "Sign up for NICFI–PlanetLab data access using the same email address "
 "associated with your GEE account."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:46
+#: ../../source/setup/nicfi.rst:48
 msgid ""
 "To get access to the NICFI data programme, go to "
 "`<https://www.planet.com/nicfi>`_."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:53
+#: ../../source/setup/nicfi.rst:55
 msgid "Select the **Sign up** button and fill in the form."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:59
+#: ../../source/setup/nicfi.rst:61
 msgid ""
 "After submitting the form, an email will be sent with a link to activate "
 "your account. Check your email for an invitation to complete the signup "
 "process."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:62
+#: ../../source/setup/nicfi.rst:64
 msgid ""
 "Select the link and a new form will appear. Complete the form and you "
 "will receive a success message with a new page to sign in to your "
 "account."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:70
+#: ../../source/setup/nicfi.rst:72
 msgid ""
 "If you are already a NICFI user and would like to access the basemaps in "
 "GEE, apply for access by going to `<www.planet.com/nicfi/?gee=show>`_."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:74
+#: ../../source/setup/nicfi.rst:76
 msgid ""
 "Approval for accessing NICFI–Planet Basemaps in GEE can take up to one "
 "week."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:77
+#: ../../source/setup/nicfi.rst:79
 msgid "Access NICFI through GEE"
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:79
+#: ../../source/setup/nicfi.rst:81
 msgid ""
 "NICFI–PlanetLab data can also be accessed from GEE, allowing you to use "
 "PlanetLab imagery in SEPAL recipes, such as **Classification** or **Time "
 "series**."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:81
+#: ../../source/setup/nicfi.rst:83
 msgid "To authorize your GEE account to access PlanetLab data:"
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:83
+#: ../../source/setup/nicfi.rst:85
 msgid ""
 "Go to the `Planet Platform Explorer <www.planet.com/explorer>`__. In the "
 "upper-right corner, select **My Account**."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:89
+#: ../../source/setup/nicfi.rst:91
 msgid ""
 "Select **All plans** (see **2** in figure below), which should activate "
 "NICFI level 1 data access (**1** in figure below). If it does, select "
@@ -192,44 +194,44 @@ msgid ""
 "the page."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:95
+#: ../../source/setup/nicfi.rst:97
 msgid "Select **Edit access** (**1**) in the lower right."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:97
+#: ../../source/setup/nicfi.rst:99
 msgid ""
 "Select all checkboxes (**2**) and enter the email address (**3**) "
 "associated with your GEE account."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:99
+#: ../../source/setup/nicfi.rst:101
 msgid "Select **Connect to Earth Engine** (**4**) to finalize registration."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:103
+#: ../../source/setup/nicfi.rst:105
 msgid ""
 "To connect to GEE, your GEE email address must be the same as the email "
 "address used for SEPAL."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:109
+#: ../../source/setup/nicfi.rst:111
 msgid ""
 "The next step is to make sure SEPAL is connected to the same email "
 "address that has access to NICFI–Planet Basemaps in GEE using the same "
 "process as in GEE."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:111
+#: ../../source/setup/nicfi.rst:113
 msgid ""
 "Note: If you are already connected to a Google account with access to "
 "NICFI–Planet Basemaps in GEE, you can skip this step."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:113
+#: ../../source/setup/nicfi.rst:115
 msgid "SEPAL and GEE connected"
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:118
+#: ../../source/setup/nicfi.rst:120
 msgid ""
 "If you are either not connected to your Google account or connected via a"
 " different email address that does not have access to NICFI–Planet "
@@ -237,13 +239,13 @@ msgid ""
 " access to NICFI–Planet Basemaps in GEE."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:122
+#: ../../source/setup/nicfi.rst:124
 msgid ""
 "Allow SEPAL to access your GEE data and Google Drive account, which are "
 "required components for processing."
 msgstr ""
 
-#: ../../source/setup/nicfi.rst:126
+#: ../../source/setup/nicfi.rst:128
 msgid ""
 "For additional information that may help when processing high-resolution "
 "NICFI–Planet imagery in SEPAL, refer to `Planet Academy's section "
@@ -444,5 +446,18 @@ msgstr ""
 #~ "refer to `the section of Planet "
 #~ "Academy <https://university.planet.com/path/nicfi>`__ "
 #~ "dedicated to NICFI imagery."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Deprecated:** the NICFI Satellite Data "
+#~ "Program ended on April 1, 2025, "
+#~ "and the connection between SEPAL and "
+#~ "Planet NICFI is no longer available. "
+#~ "The instructions in this article are "
+#~ "obsolete and are kept for reference "
+#~ "only. For more information on the "
+#~ "program and its discontinuation, see the"
+#~ " `Planet Tropical Forest Observatory "
+#~ "<https://www.planet.com/tropical-forest-observatory/>`__."
 #~ msgstr ""
 
