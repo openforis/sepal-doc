@@ -13,6 +13,7 @@ DOCNAMES = {
     "cookbook/class_change",
     "cookbook/classification",
     "cookbook/optical_mosaic",
+    "cookbook/planet_mosaic",
     "cookbook/radar_mosaic",
     "cookbook/time_series",
     "feature/tasks",
