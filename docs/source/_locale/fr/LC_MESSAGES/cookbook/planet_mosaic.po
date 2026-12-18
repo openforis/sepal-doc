@@ -1,22 +1,18 @@
+
 msgid ""
 msgstr ""
-"Project-Id-Version: sepal-doc\n"
+"Project-Id-Version:  sepal-doc\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-03-07 09:39+0100\n"
-"PO-Revision-Date: 2024-03-07 08:53\n"
+"POT-Creation-Date: 2026-12-16 15:07+0000\n"
+"PO-Revision-Date: 2024-03-07 08:53+0000\n"
 "Last-Translator: \n"
-"Language-Team: French\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.14.0\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Crowdin-Project: sepal-doc\n"
-"X-Crowdin-Project-ID: 562097\n"
-"X-Crowdin-Language: fr\n"
-"X-Crowdin-File: /main/docs/source/_locale/en/LC_MESSAGES/cookbook/planet_mosaic.po\n"
-"X-Crowdin-File-ID: 71\n"
 "Language: fr_FR\n"
+"Language-Team: French\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: ../../source/cookbook/planet_mosaic.rst:2
 msgid "Planet mosaic"
@@ -31,347 +27,584 @@ msgid "Overview"
 msgstr "Aperçu"
 
 #: ../../source/cookbook/planet_mosaic.rst:8
-msgid "A mosaic is a process of combining spatially overlapping images into an individual image."
+msgid ""
+"A mosaic is a combination of spatially overlapping images into a single "
+"image. The SEPAL recipe for Planet mosaics allows you to combine Planet "
+"images acquired over a period of time into one cloud-free composite "
+"within any area of interest (AOI), which can then be used in subsequent "
+"analysis, such as land cover classification."
 msgstr ""
 
 #: ../../source/cookbook/planet_mosaic.rst:10
-msgid "In the SEPAL platform, you can create a composite dataset from Planet images taken at different times by using different techniques. For example, you can choose to keep only the pixel value from the first or last image, or combine the values of the overlapping pixels using a weighting algorithm, the average, or the maximum or minimum value. In addition, certain preprocessing tasks can be applied to mask clouds, shadows, snow, etc. These operations are complex and repetitive. SEPAL offers an interactive and intuitive way to create Planet mosaics within any area of interest (AOI)."
+msgid ""
+"Planet imagery has a very high spatial resolution (about 3 m for daily "
+"imagery and about 4.8 m for basemaps), with four spectral bands: "
+"**blue**, **green**, **red** and **near-infrared** (NIR). SEPAL can build"
+" the mosaic from the Planet data you have access to in Google Earth "
+"Engine (GEE):"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:18
-msgid "You won't be able to retrieve images if your SEPAL and Google Earth Engine (GEE) accounts are not connected (see `Connect SEPAL to GEE <../setup/gee.html>`__)."
+#: ../../source/cookbook/planet_mosaic.rst:12
+msgid ""
+"**Custom basemaps**: Planet basemap collections (composites of Planet "
+"scenes)."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:20
-msgid "You also need to connect your GEE account with Planet (see `Use NICFI - Planet Lab data <../setup/nicfi.html>`__)."
+#: ../../source/cookbook/planet_mosaic.rst:13
+msgid "**Daily imagery**: individual Planet scenes."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:23
-msgid "Start"
-msgstr "Commencer"
+#: ../../source/cookbook/planet_mosaic.rst:15
+msgid ""
+"A third source, **NICFI basemaps**, gave free access to the monthly (or "
+"six-monthly) Planet composites of the tropics made available by Norway's "
+"International Climate and Forests Initiative (NICFI), but it can no "
+"longer be used (see the warning below)."
+msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:25
-msgid "Once the :code:`Planet mosaic` recipe is selected, SEPAL will show the recipe process in a new tab (see **1** in the image below) and the AOI selection window will appear in the lower right (**2**)."
+#: ../../source/cookbook/planet_mosaic.rst:19
+msgid ""
+"The `NICFI Satellite Data Program ended "
+"<https://www.nicfi.no/?p=16664>`__ on 23 January 2025, and free access to"
+" the NICFI Planet basemaps was discontinued at the end of March 2025. The"
+" :guilabel:`NICFI basemaps` option is still displayed in SEPAL, but you "
+"will need your own Planet data in GEE (:guilabel:`Custom basemaps` or "
+":guilabel:`Daily imagery`) to build a Planet mosaic."
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:21
+msgid ""
+"For every pixel, SEPAL masks the clouds and cloud shadows of each image, "
+"then keeps the **median** value of the remaining observations within the "
+"selected dates. The masking can be adjusted in the recipe options."
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:29
+msgid ""
+"You won't be able to retrieve images if your SEPAL and Google Earth "
+"Engine (GEE) accounts are not connected. For more information, go to "
+":doc:`../setup/gee`."
 msgstr ""
 
 #: ../../source/cookbook/planet_mosaic.rst:31
-msgid "The first step is to change the name of the recipe, which will be used to name your files and recipes in SEPAL folders."
+msgid "You also need access to Planet data in your GEE account."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:33
-msgid "Double-click the tab and enter a new name (it will default to :code:`Planet_mosaic_<start_date>_<end_date>`)."
+#: ../../source/cookbook/planet_mosaic.rst:34
+msgid "Start"
+msgstr "Commencer"
+
+#: ../../source/cookbook/planet_mosaic.rst:36
+msgid ""
+"To create a new Planet mosaic, go to the :btn:`<fa-solid fa-globe>` "
+"**Process** section and select :btn:`<fa-solid fa-plus> Add recipe`. In "
+"the **Create recipe** list that opens, select **Planet mosaic**."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:45
-msgid "The SEPAL team recommends using the following naming convention: :code:`<aoi name>_<dates>_<measure>`."
-msgstr "L'équipe SEPAL recommande d'utiliser la convention suivante : :code:`<aoi name>_<dates>_<measure>`."
+#: ../../source/cookbook/planet_mosaic.rst:42
+msgid ""
+"Once the **Planet mosaic** recipe is selected, SEPAL will display the "
+"recipe process in a new tab. The first step is to change the name of the "
+"recipe. This name will be used to identify your files and recipes in "
+"SEPAL folders. Use the best-suited convention for your needs. Simply "
+"double-click the tab (see **1** in the image below) and write a new name."
+" It defaults to :code:`Planet_mosaic_<creation date>_<creation time>` "
+"(e.g. :code:`Planet_mosaic_2026-12-01_14-18-05`)."
+msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:48
+#: ../../source/cookbook/planet_mosaic.rst:46
+msgid ""
+"The SEPAL team recommends using the following naming convention: "
+":code:`<aoi name>_<dates>_<measure>`."
+msgstr ""
+"L'équipe SEPAL recommande d'utiliser la convention suivante : :code:`<aoi"
+" name>_<dates>_<measure>`."
+
+#: ../../source/cookbook/planet_mosaic.rst:53
 msgid "Parameters"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:50
-msgid "In the lower right, four tabs are available, allowing you to customize the planet mosaic to your needs."
-msgstr ""
-
-#: ../../source/cookbook/planet_mosaic.rst:52
-msgid ":guilabel:`AOI`: Area of interest (AOI)"
-msgstr ""
-
-#: ../../source/cookbook/planet_mosaic.rst:53
-msgid ":guilabel:`DAT`: Dates of time series"
-msgstr ""
-
-#: ../../source/cookbook/planet_mosaic.rst:54
-msgid ":guilabel:`SRC`: Time series dataset source"
-msgstr ""
-
 #: ../../source/cookbook/planet_mosaic.rst:55
-msgid ":guilabel:`OPT`: Filtering options"
+msgid ""
+"When a new recipe opens, the **Area of interest** window is displayed in "
+"the lower-right corner (see **2** in the image above). To its right, four"
+" tabs are available, which allow you to customize the mosaic to your "
+"needs:"
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:57
+msgid ":guilabel:`AOI`: area of interest"
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:58
+msgid ":guilabel:`DAT`: dates of the mosaic"
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:59
+msgid ":guilabel:`SRC`: source of the Planet imagery"
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:60
+msgid ":guilabel:`OPT`: cloud and shadow masking options"
 msgstr ""
 
 #: ../../source/cookbook/planet_mosaic.rst:62
+msgid ""
+"When you create a new recipe, SEPAL guides you through the first three "
+"panels (:guilabel:`AOI`, :guilabel:`DAT` and :guilabel:`SRC`): select "
+":guilabel:`Next` to move to the following panel, :guilabel:`Back` to "
+"return to the previous one, and :guilabel:`Done` in the last one. "
+"Afterwards, select a tab to open the corresponding panel. Each panel is "
+"described in the following sections."
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:65
 msgid "AOI selection"
 msgstr "Sélection de l'AOI"
 
-#: ../../source/cookbook/planet_mosaic.rst:64
-msgid "The data exported by the recipe will be cut to the bounds of the AOI."
-msgstr ""
-
-#: ../../source/cookbook/planet_mosaic.rst:66
-msgid "There are multiple ways to select the AOI in SEPAL:"
-msgstr ""
-
-#: ../../source/cookbook/planet_mosaic.rst:68
-msgid "administrative boundaries"
+#: ../../source/cookbook/planet_mosaic.rst:67
+msgid ""
+"The data exported by the recipe will be generated from within the bounds "
+"of the AOI. There are five ways to select the AOI, listed in the **Area "
+"of interest** panel:"
 msgstr ""
 
 #: ../../source/cookbook/planet_mosaic.rst:69
-msgid "EE Tables"
-msgstr "Tables EE"
+msgid ":guilabel:`Select country/province` (administrative boundaries)"
+msgstr ""
 
 #: ../../source/cookbook/planet_mosaic.rst:70
-msgid "drawn polygons"
+msgid ":guilabel:`Select from EE Table` (GEE tables)"
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:71
+msgid ""
+":guilabel:`From asset or recipe` (the area covered by a GEE image asset "
+"or another SEPAL recipe)"
 msgstr ""
 
 #: ../../source/cookbook/planet_mosaic.rst:72
-msgid "These are extensively described in our documentation (see :doc:`../feature/aoi_selector`)."
+msgid ""
+":guilabel:`From GeoID` (a location registered with the Open Foris GeoID "
+"service)"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:79
-msgid "Date"
+#: ../../source/cookbook/planet_mosaic.rst:73
+msgid ":guilabel:`Draw a polygon` (drawn polygons)"
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:75
+msgid ""
+"They are extensively described in our documentation. For more "
+"information, read :doc:`../feature/aoi_selector`."
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:78
+#, fuzzy
+msgid "Dates"
 msgstr "Date"
 
-#: ../../source/cookbook/planet_mosaic.rst:81
-msgid "In the :guilabel:`DAT` tab, select the dates of the time series used to build the composited image (i.e. start date and end date)."
+#: ../../source/cookbook/planet_mosaic.rst:80
+msgid ""
+"In the :guilabel:`DAT` tab, select the time frame of the mosaic with a "
+"**From date** and a **To date**. Every Planet image acquired within this "
+"period will be used to build the mosaic."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:87
-msgid "Select :btn:`<fa-solid fa-calendar-days>` to choose your date."
+#: ../../source/cookbook/planet_mosaic.rst:82
+msgid ""
+"By default, the period runs from 1 January of the current year to today. "
+"Dates can be selected from 1 April 2013 onward, and the **To date** must "
+"be after the **From date**."
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:90
+msgid ""
+"Basemaps are composites covering a fixed period (e.g. one month). Choose "
+"a period that covers several basemaps; otherwise, the mosaic will be "
+"built from a single basemap."
 msgstr ""
 
 #: ../../source/cookbook/planet_mosaic.rst:93
-msgid "Then, select the :btn:`<fa-solid fa-chevron-right> Next` button."
-msgstr ""
-
-#: ../../source/cookbook/planet_mosaic.rst:96
 msgid "Sources"
 msgstr "Sources"
 
+#: ../../source/cookbook/planet_mosaic.rst:95
+msgid ""
+"In the :guilabel:`SRC` tab, select the Planet data used to build the "
+"mosaic under :guilabel:`Collection type`:"
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:97
+msgid ""
+":guilabel:`NICFI basemaps`: the NICFI Planet basemaps (level 1 "
+"composites) for Africa, Asia and the Americas. This is the default, and "
+"no asset needs to be entered. As the NICFI program has ended, this option"
+" no longer gives access to the basemaps (see the warning in `Overview`_)."
+msgstr ""
+
 #: ../../source/cookbook/planet_mosaic.rst:98
-msgid "SEPAL can use multiple data sources to create your mosaics/composites, as long as they are Planet-related datasets."
+msgid ""
+":guilabel:`Custom basemaps`: another collection of Planet basemaps (level"
+" 1 composites)."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:100
-msgid "Three options are available:"
+#: ../../source/cookbook/planet_mosaic.rst:99
+msgid ""
+":guilabel:`Daily imagery`: a collection of daily Planet scenes (level 2 "
+"imagery)."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:102
-msgid ":guilabel:`NICFI basemaps`"
-msgstr ""
-
-#: ../../source/cookbook/planet_mosaic.rst:103
-msgid ":guilabel:`Custom basemaps`"
-msgstr ""
-
-#: ../../source/cookbook/planet_mosaic.rst:104
-msgid ":guilabel:`Daily imagery`"
-msgstr ""
-
-#: ../../source/cookbook/planet_mosaic.rst:106
-msgid "Select :btn:`<fa-solid fa-check> Done` to finish the process."
+#: ../../source/cookbook/planet_mosaic.rst:101
+msgid ""
+"For :guilabel:`Custom basemaps` and :guilabel:`Daily imagery`, enter the "
+"**Earth Engine asset ID** of the collection in GEE. The asset must be an "
+":code:`ImageCollection` that your GEE account can read."
 msgstr ""
 
 #: ../../source/cookbook/planet_mosaic.rst:109
-msgid "NICFI basemaps"
+msgid ""
+"The :guilabel:`Custom basemaps` and :guilabel:`Daily imagery` options "
+"require Planet data delivered to GEE through your own Planet "
+"subscription."
 msgstr ""
 
 #: ../../source/cookbook/planet_mosaic.rst:111
-msgid "The NICFI basemap uses Level 1 NICFI data provided by SEPAL (NICFI refers to Norway’s International Climate and Forests Initiative)."
+msgid ""
+"For daily imagery, SEPAL first removes the pixels flagged by Planet as "
+"cloud, cloud shadow, haze or snow in the usable data mask (UDM) delivered"
+" with each scene."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:115
-msgid "Since the data provided consists of monthly mosaics, your time range needs to be longer than one month (otherwise, only one image will be used)."
-msgstr ""
-
-#: ../../source/cookbook/planet_mosaic.rst:122
-msgid "Custom basemaps"
-msgstr ""
-
-#: ../../source/cookbook/planet_mosaic.rst:124
-msgid "You can provide a custom :code:`ImageCollection` Planet asset (such as NICFI Level 1 data provided to registered users)."
-msgstr ""
-
-#: ../../source/cookbook/planet_mosaic.rst:131
-msgid "Daily imagery"
-msgstr ""
-
-#: ../../source/cookbook/planet_mosaic.rst:135
-msgid "Only users with access to NICFI Level 2 data can use this option."
-msgstr ""
-
-#: ../../source/cookbook/planet_mosaic.rst:137
-msgid "Choose this option to provide custom Planet daily :code:`ImageCollection` imagery."
-msgstr ""
-
-#: ../../source/cookbook/planet_mosaic.rst:144
+#: ../../source/cookbook/planet_mosaic.rst:114
 msgid "Options"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:148
-msgid "This step is not mandatory since Planet mosaics are already sanitized."
+#: ../../source/cookbook/planet_mosaic.rst:116
+msgid ""
+"In the :guilabel:`OPT` tab, you can adjust how clouds and cloud shadows "
+"are masked before the images are combined. Changing these options is not "
+"mandatory: Planet basemaps are already cloud-free composites, and the "
+"default values are suitable in most cases."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:150
-msgid "SEPAL provides options to customize images used to create the compositing mosaic; the selected parameter will be automatically applied to the analysis."
+#: ../../source/cookbook/planet_mosaic.rst:123
+msgid "Histogram matching"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:152
-msgid "Select the :btn:`<fa-solid fa-xmark> Close` button to complete customization."
+#: ../../source/cookbook/planet_mosaic.rst:125
+msgid ""
+"This option is only displayed when :guilabel:`Daily imagery` is selected "
+"in the :guilabel:`SRC` tab. When :guilabel:`Enabled`, SEPAL normalizes "
+"every daily image against a Landsat reference image of the same area and "
+"time of year before combining them. This significantly improves the "
+"overall consistency of the mosaic and reduces noise, but slows down "
+"processing and can cause some details to be lost. The default is "
+":guilabel:`Disabled`."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:159
+#: ../../source/cookbook/planet_mosaic.rst:128
 msgid "Cloud masking"
 msgstr "Masquage des nuages"
 
-#: ../../source/cookbook/planet_mosaic.rst:161
-msgid "Planet composites already remove clouds. Setting this parameter to a value greater than zero (0) will remove additional clouds using a GEE algorithm."
+#: ../../source/cookbook/planet_mosaic.rst:130
+msgid ""
+"SEPAL computes a cloud score for every pixel of every image, based on its"
+" brightness in the visible and near-infrared bands. Pixels with a high "
+"cloud score are removed before the images are combined. The higher the "
+"value of the slider, the more pixels are considered cloudy and removed; "
+"at **0%**, no additional clouds are removed. The default is **85%**."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:164
-msgid "Shadow masking"
+#: ../../source/cookbook/planet_mosaic.rst:133
+#, fuzzy
+msgid "Cloud shadow masking"
+msgstr "Masquage des nuages"
+
+#: ../../source/cookbook/planet_mosaic.rst:135
+msgid ""
+"SEPAL compares the brightness of every pixel with the median brightness "
+"of that pixel over the period. Pixels that are much darker than usual are"
+" considered cloud shadows and removed. The higher the value of the "
+"slider, the more pixels are removed; at **0%**, no additional shadows are"
+" removed. The default is **60%**."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:166
-msgid "Planet composites already remove shadows. Setting this parameter to a greater value than zero (0) will remove additional shadows using a GEE algorithm."
+#: ../../source/cookbook/planet_mosaic.rst:139
+msgid ""
+"Cloud shadow masking is not applied to :guilabel:`Daily imagery` when "
+":guilabel:`Histogram matching` is :guilabel:`Disabled`. In that case, "
+"only the Planet usable data mask and the cloud masking are used."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:169
+#: ../../source/cookbook/planet_mosaic.rst:142
 msgid "Cloud buffering"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:171
-msgid ":guilabel:`none`: Only mask clouds. It might leave hazy pixels around masked clouds but will minimize the amount of masked pixels in the mosaic."
+#: ../../source/cookbook/planet_mosaic.rst:144
+msgid ""
+":guilabel:`None`: only mask the clouds. It might leave hazy pixels around"
+" masked clouds, but will minimize the amount of masked pixels in the "
+"mosaic. This is the default."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:172
-msgid ":guilabel:`moderate`: Mask an additional 120 m around each larger cloud. This helps prevent hazy pixels at the border of clouds from being included in the mosaic."
+#: ../../source/cookbook/planet_mosaic.rst:145
+msgid ""
+":guilabel:`Moderate`: mask an additional 120 m around each larger cloud. "
+"This helps prevent hazy pixels at the border of clouds from being "
+"included in the mosaic."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:173
-msgid ":guilabel:`aggressive`: Mask an additional 600 m around each larger cloud. This helps prevent hazy pixels at the borders of clouds from being included in the mosaic."
+#: ../../source/cookbook/planet_mosaic.rst:146
+msgid ""
+":guilabel:`Aggressive`: mask an additional 600 m around each larger "
+"cloud. This helps prevent hazy pixels at the border of clouds from being "
+"included in the mosaic."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:176
+#: ../../source/cookbook/planet_mosaic.rst:149
 msgid "Analysis"
 msgstr "Analyse"
 
-#: ../../source/cookbook/planet_mosaic.rst:178
-msgid "Once all of the parameters have been set, the mosaic will be rendered on the fly. Multiple color combinations can be displayed (see the following figures)."
+#: ../../source/cookbook/planet_mosaic.rst:151
+msgid ""
+"Once all of the parameters have been set, the mosaic is rendered on the "
+"fly on the map. To change how it is displayed, select a visualization in "
+"the **Bands** list of the recipe layer (see the first image below). The "
+"following visualizations are available (for more information, see "
+":doc:`../feature/visualization`):"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:201
+#: ../../source/cookbook/planet_mosaic.rst:153
+msgid ""
+"Band combinations: :code:`red, green, blue` (natural color) and "
+":code:`nir, red, green` (false color)"
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:154
+msgid ""
+"Indexes: :code:`ndvi`, :code:`ndwi`, :code:`evi`, :code:`evi2`, "
+":code:`savi` and :code:`kndvi`"
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:177
 msgid "Retrieve"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:205
-msgid "You cannot export a recipe as an asset or a :code:`.tiff` file without a small computation quota (if you are a new user, see :doc:`../setup/resource`)."
+#: ../../source/cookbook/planet_mosaic.rst:181
+msgid ""
+"You cannot export a recipe as an asset or a :code:`.tif` file without a "
+"small computation quota. If you are a new user, see "
+":doc:`../setup/resource`."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:207
-msgid "Select the :btn:`<fa-solid fa-cloud-arrow-down>` tab, which will display the **Retrieve** pane, where you can select which bands or indexes to download, as well as specify the output scale and destination."
+#: ../../source/cookbook/planet_mosaic.rst:183
+msgid ""
+"In the upper-right corner, select the :btn:`<fa-solid fa-cloud-arrow-"
+"down>` button to open the **Retrieve** panel, where you can select the "
+"exportation parameters."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:214
-msgid "Bands"
+#: ../../source/cookbook/planet_mosaic.rst:190
+msgid "Bands to retrieve"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:216
-msgid "Select the band(s) to export in the mosaic. There is no maximum number; however, exporting useless bands will increase the size and time of the output."
+#: ../../source/cookbook/planet_mosaic.rst:192
+msgid ""
+"Select the band(s) to export with the mosaic in **Bands to retrieve**. "
+"There is no maximum number of bands, but exporting useless bands will "
+"only increase the size and time of the output. For a description of each "
+"band and index, see :doc:`../feature/optical_bands`."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:220
-msgid "There is no fixed rule to band selection. Every index will be more useful to the type of analysis you are performing. The knowledge of the study area, evolution expected and careful selection of an adapted band combination will improve the quality of downstream analysis."
+#: ../../source/cookbook/planet_mosaic.rst:196
+msgid ""
+"There is no fixed rule to the band selection. Each index is more adapted "
+"to a set of analyses in a defined biome. The knowledge of the study area,"
+" the evolution expected and the careful selection of an adapted band "
+"combination will improve the quality of downstream analysis."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:223
+#: ../../source/cookbook/planet_mosaic.rst:199
 msgid "Raw bands"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:225
+#: ../../source/cookbook/planet_mosaic.rst:201
 msgid ":guilabel:`blue`: blue"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:226
+#: ../../source/cookbook/planet_mosaic.rst:202
 msgid ":guilabel:`green`: green"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:227
+#: ../../source/cookbook/planet_mosaic.rst:203
 msgid ":guilabel:`red`: red"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:228
+#: ../../source/cookbook/planet_mosaic.rst:204
 msgid ":guilabel:`nir`: near-infrared"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:232
+#: ../../source/cookbook/planet_mosaic.rst:207
 msgid "Indexes"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:234
-msgid ":guilabel:`NDVI`: `Normalized difference vegetation index <https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index>`__"
+#: ../../source/cookbook/planet_mosaic.rst:209
+msgid ""
+":guilabel:`ndvi`: `Normalized difference vegetation index "
+"<https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index>`__"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:235
-msgid ":guilabel:`NDMI`: `Normalized difference moisture index <http://dx.doi.org/10.1016/S0034-4257(01)00318-2>`__"
+#: ../../source/cookbook/planet_mosaic.rst:210
+msgid ""
+":guilabel:`ndwi`: `Normalized difference water index "
+"<https://en.wikipedia.org/wiki/Normalized_difference_water_index>`__"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:236
-msgid ":guilabel:`NDWI`: `Normalized difference water index <https://en.wikipedia.org/wiki/Normalized_difference_water_index>`__"
+#: ../../source/cookbook/planet_mosaic.rst:211
+msgid ""
+":guilabel:`evi`: `Enhanced vegetation index "
+"<https://doi.org/10.1016/S0034-4257(02)00096-2>`__"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:237
-msgid ":guilabel:`EVI`: `Enhanced vegetation index <doi:10.1016/S0034-4257(02)00096-2>`__"
+#: ../../source/cookbook/planet_mosaic.rst:212
+msgid ""
+":guilabel:`evi2`: `Two-band enhanced vegetation index "
+"<https://doi.org/10.1016/j.rse.2008.06.006>`__"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:238
-msgid ":guilabel:`EVI2`: Two-band EVI (Enhanced vegetation index)"
+#: ../../source/cookbook/planet_mosaic.rst:213
+msgid ""
+":guilabel:`savi`: `Soil-adjusted vegetation index "
+"<https://doi.org/10.1016/0034-4257(88)90106-X>`__"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:239
-msgid ":guilabel:`SAVI`: `Soil-adjusted vegetation index <http://dx.doi.org/10.1016/0034-4257(88)90106-X>`__"
+#: ../../source/cookbook/planet_mosaic.rst:214
+msgid ""
+":guilabel:`kndvi`: `Kernel normalized difference vegetation index "
+"<https://doi.org/10.1126/sciadv.abc7447>`__"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:242
+#: ../../source/cookbook/planet_mosaic.rst:216
+msgid ""
+"The indexes are stored as integers, multiplied by 10,000 (e.g. an NDVI of"
+" 0.75 is stored as 7500)."
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:219
 msgid "Scale"
 msgstr "Échelle"
 
-#: ../../source/cookbook/planet_mosaic.rst:244
-msgid "You can set a custom scale for exportation by changing the value in the :code:`Scale` field. Requesting a smaller resolution than the image's native resolution will not improve the quality of the output, only its size (note that PlanetLab data's native resolution is 3.0–4.1 m [altitude-dependent ground sample distance; `see more info <https://assets.planet.com/docs/Planet_Combined_Imagery_Product_Specs_letter_screen.pdf>`__])."
+#: ../../source/cookbook/planet_mosaic.rst:221
+msgid ""
+"You can set a custom scale for exportation by selecting a value in metres"
+" (m). The default is **3 m**. Note that requesting a smaller resolution "
+"than the native resolution of the data will not improve the quality of "
+"the output, just its size. Planet basemaps have a resolution of about 4.8"
+" m, and Planet daily imagery about 3 m (see the `Planet imagery product "
+"specifications "
+"<https://assets.planet.com/docs/Planet_Combined_Imagery_Product_Specs_letter_screen.pdf>`__)."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:247
+#: ../../source/cookbook/planet_mosaic.rst:224
 msgid "Destination"
 msgstr "Récupérer vers"
 
-#: ../../source/cookbook/planet_mosaic.rst:249
-msgid "You can export the mosaic composition to the :guilabel:`SEPAL workspace` or to :guilabel: GEE as an `Asset`."
+#: ../../source/cookbook/planet_mosaic.rst:226
+msgid "Choose a single destination for the export:"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:251
-msgid "In both cases, the same image will be exported; however, for the former, the image will be exported in :code:`.tif` format to the :code:`Downloads` SEPAL folder; for the latter, the image will be exported to your GEE account **Assets** list."
+#: ../../source/cookbook/planet_mosaic.rst:228
+msgid ""
+":guilabel:`Google Earth Engine asset`: the image is exported to your GEE "
+"account as an asset. You can export it either as a single **Image** or as"
+" an **Image collection** (tiled, which is better suited to large "
+"exports), and set its sharing to **Private** or **Public**. The **Asset "
+"ID** field defines where the asset is saved in your GEE account."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:255
-msgid "If :guilabel:`GEE Asset` is not displayed, your GEE account is not connected to SEPAL (see `Connect SEPAL to GEE <../setup/gee.html>`__)."
+#: ../../source/cookbook/planet_mosaic.rst:229
+msgid ""
+":guilabel:`Google Drive`: the image is exported to the Google Drive of "
+"the connected Google account."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:257
-msgid "Select :btn:`<fa-solid fa-check> Apply` to start the download process."
+#: ../../source/cookbook/planet_mosaic.rst:230
+msgid ""
+":guilabel:`SEPAL workspace`: the image is written to your SEPAL files in "
+":code:`.tif` format. The **Workspace path** defines the destination "
+"folder (by default :code:`downloads/<recipe name>`, or "
+":code:`downloads/<project name>/<recipe name>` if the recipe belongs to a"
+" project), and the **Filename prefix** is added to the name of every "
+"exported file (by default, the recipe name)."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:260
+#: ../../source/cookbook/planet_mosaic.rst:234
+msgid ""
+"The **Google Earth Engine asset** and **Google Drive** destinations are "
+"only displayed when a Google account is connected to SEPAL. If they are "
+"missing, please refer to `Connect SEPAL to GEE <../setup/gee.html>`__."
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:236
+msgid ""
+"Select :guilabel:`More` to show additional export settings (e.g. **Shard "
+"size**, **Tile size**, **CRS** and **CRS transform**). The default values"
+" are suitable in most cases; reduce the shard or tile size if the export "
+"runs out of memory."
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:238
+msgid "Select :guilabel:`Retrieve` to start the export process."
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:241
+msgid "Exportation status"
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:243
+msgid ""
+"Follow the export in the **Tasks** tab (lower-left corner). For more "
+"information, see :doc:`../feature/tasks`."
+msgstr ""
+
+#: ../../source/cookbook/planet_mosaic.rst:246
 msgid "Access"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:262
-msgid "Once the download process is complete, access the data in your SEPAL folders, stored in :code:`Downloads` in the following format:"
+#: ../../source/cookbook/planet_mosaic.rst:248
+msgid ""
+"Once the export to the SEPAL workspace is complete, you can access the "
+"data in your SEPAL folders. By default, the data are stored in the "
+":code:`downloads` folder using the following format:"
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:277
-msgid "Understanding how images are stored in a Planet mosaic is only required if you want to use them manually. SEPAL applications are bound to this tiling system and can digest this information for you."
+#: ../../source/cookbook/planet_mosaic.rst:263
+msgid ""
+"Understanding how images are stored in a Planet mosaic is only required "
+"if you want to manually use them. The SEPAL applications are bound to "
+"this tiling system and can digest the information for you."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:279
-msgid "The data are stored in a folder using the previously chosen name of the Planet mosaic (as described in the **Start** section of this article). Since the data is spatially too big to be exported at once, it is divided into smaller pieces and reassembled in a :code:`<PM name>_<gee tile id>.vrt` file."
+#: ../../source/cookbook/planet_mosaic.rst:265
+msgid ""
+"The data are stored in a folder named after the recipe (see `Start`_). "
+"Large images are too big to be exported as a single file, so they are "
+"divided into smaller tiles (:code:`.tif` files), which are brought back "
+"together by a :code:`<recipe name>.vrt` file."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:283
-msgid "The full folder with consistent tree hierarchy is required to read the :code:`.vrt` file."
+#: ../../source/cookbook/planet_mosaic.rst:269
+msgid ""
+"The full folder, with all its files, is required to read the :code:`.vrt`"
+" file."
 msgstr ""
 
-#: ../../source/cookbook/planet_mosaic.rst:287
-msgid "Now that you have downloaded the Planet mosaic to your SEPAL account and/or GEE account, it can be retrieved to your computer using `FileZilla <../setup.filezilla.html>`__ or used in other SEPAL workflows."
+#: ../../source/cookbook/planet_mosaic.rst:273
+msgid ""
+"Now that you have exported the Planet mosaic to your SEPAL workspace, it "
+"can be downloaded to your computer using `file exchange options "
+"<../setup/filezilla.html>`__ or used in other SEPAL workflows."
 msgstr ""
 
 #~ msgid ""
@@ -868,5 +1101,397 @@ msgstr ""
 #~ "divided into smaller pieces and "
 #~ "reassembled in a :code:`<PM name>_<gee "
 #~ "tile id>.vrt` file."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "A mosaic is a process of combining"
+#~ " spatially overlapping images into an "
+#~ "individual image."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "In the SEPAL platform, you can "
+#~ "create a composite dataset from Planet"
+#~ " images taken at different times by"
+#~ " using different techniques. For example,"
+#~ " you can choose to keep only "
+#~ "the pixel value from the first or"
+#~ " last image, or combine the values"
+#~ " of the overlapping pixels using a"
+#~ " weighting algorithm, the average, or "
+#~ "the maximum or minimum value. In "
+#~ "addition, certain preprocessing tasks can "
+#~ "be applied to mask clouds, shadows, "
+#~ "snow, etc. These operations are complex"
+#~ " and repetitive. SEPAL offers an "
+#~ "interactive and intuitive way to create"
+#~ " Planet mosaics within any area of"
+#~ " interest (AOI)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You won't be able to retrieve "
+#~ "images if your SEPAL and Google "
+#~ "Earth Engine (GEE) accounts are not "
+#~ "connected (see `Connect SEPAL to GEE "
+#~ "<../setup/gee.html>`__)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You also need to connect your GEE"
+#~ " account with Planet (see `Use NICFI"
+#~ " - Planet Lab data "
+#~ "<../setup/nicfi.html>`__)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Once the :code:`Planet mosaic` recipe is"
+#~ " selected, SEPAL will show the recipe"
+#~ " process in a new tab (see "
+#~ "**1** in the image below) and the"
+#~ " AOI selection window will appear in"
+#~ " the lower right (**2**)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The first step is to change the"
+#~ " name of the recipe, which will "
+#~ "be used to name your files and "
+#~ "recipes in SEPAL folders."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Double-click the tab and enter a"
+#~ " new name (it will default to "
+#~ ":code:`Planet_mosaic_<start_date>_<end_date>`)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "In the lower right, four tabs are"
+#~ " available, allowing you to customize "
+#~ "the planet mosaic to your needs."
+#~ msgstr ""
+
+#~ msgid ":guilabel:`AOI`: Area of interest (AOI)"
+#~ msgstr ""
+
+#~ msgid ":guilabel:`DAT`: Dates of time series"
+#~ msgstr ""
+
+#~ msgid ":guilabel:`SRC`: Time series dataset source"
+#~ msgstr ""
+
+#~ msgid ":guilabel:`OPT`: Filtering options"
+#~ msgstr ""
+
+#~ msgid "The data exported by the recipe will be cut to the bounds of the AOI."
+#~ msgstr ""
+
+#~ msgid "There are multiple ways to select the AOI in SEPAL:"
+#~ msgstr ""
+
+#~ msgid "administrative boundaries"
+#~ msgstr ""
+
+#~ msgid "EE Tables"
+#~ msgstr "Tables EE"
+
+#~ msgid "drawn polygons"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "These are extensively described in our"
+#~ " documentation (see :doc:`../feature/aoi_selector`)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "In the :guilabel:`DAT` tab, select the"
+#~ " dates of the time series used "
+#~ "to build the composited image (i.e. "
+#~ "start date and end date)."
+#~ msgstr ""
+
+#~ msgid "Select :btn:`<fa-solid fa-calendar-days>` to choose your date."
+#~ msgstr ""
+
+#~ msgid "Then, select the :btn:`<fa-solid fa-chevron-right> Next` button."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "SEPAL can use multiple data sources "
+#~ "to create your mosaics/composites, as "
+#~ "long as they are Planet-related "
+#~ "datasets."
+#~ msgstr ""
+
+#~ msgid "Three options are available:"
+#~ msgstr ""
+
+#~ msgid ":guilabel:`NICFI basemaps`"
+#~ msgstr ""
+
+#~ msgid ":guilabel:`Custom basemaps`"
+#~ msgstr ""
+
+#~ msgid ":guilabel:`Daily imagery`"
+#~ msgstr ""
+
+#~ msgid "Select :btn:`<fa-solid fa-check> Done` to finish the process."
+#~ msgstr ""
+
+#~ msgid "NICFI basemaps"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The NICFI basemap uses Level 1 "
+#~ "NICFI data provided by SEPAL (NICFI "
+#~ "refers to Norway’s International Climate "
+#~ "and Forests Initiative)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Since the data provided consists of "
+#~ "monthly mosaics, your time range needs"
+#~ " to be longer than one month "
+#~ "(otherwise, only one image will be "
+#~ "used)."
+#~ msgstr ""
+
+#~ msgid "Custom basemaps"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You can provide a custom "
+#~ ":code:`ImageCollection` Planet asset (such as"
+#~ " NICFI Level 1 data provided to "
+#~ "registered users)."
+#~ msgstr ""
+
+#~ msgid "Daily imagery"
+#~ msgstr ""
+
+#~ msgid "Only users with access to NICFI Level 2 data can use this option."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Choose this option to provide custom "
+#~ "Planet daily :code:`ImageCollection` imagery."
+#~ msgstr ""
+
+#~ msgid "This step is not mandatory since Planet mosaics are already sanitized."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "SEPAL provides options to customize "
+#~ "images used to create the compositing"
+#~ " mosaic; the selected parameter will "
+#~ "be automatically applied to the "
+#~ "analysis."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Select the :btn:`<fa-solid fa-xmark> "
+#~ "Close` button to complete customization."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Planet composites already remove clouds. "
+#~ "Setting this parameter to a value "
+#~ "greater than zero (0) will remove "
+#~ "additional clouds using a GEE algorithm."
+#~ msgstr ""
+
+#~ msgid "Shadow masking"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Planet composites already remove shadows. "
+#~ "Setting this parameter to a greater "
+#~ "value than zero (0) will remove "
+#~ "additional shadows using a GEE "
+#~ "algorithm."
+#~ msgstr ""
+
+#~ msgid ""
+#~ ":guilabel:`none`: Only mask clouds. It "
+#~ "might leave hazy pixels around masked"
+#~ " clouds but will minimize the amount"
+#~ " of masked pixels in the mosaic."
+#~ msgstr ""
+
+#~ msgid ""
+#~ ":guilabel:`moderate`: Mask an additional 120"
+#~ " m around each larger cloud. This "
+#~ "helps prevent hazy pixels at the "
+#~ "border of clouds from being included "
+#~ "in the mosaic."
+#~ msgstr ""
+
+#~ msgid ""
+#~ ":guilabel:`aggressive`: Mask an additional 600"
+#~ " m around each larger cloud. This "
+#~ "helps prevent hazy pixels at the "
+#~ "borders of clouds from being included"
+#~ " in the mosaic."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Once all of the parameters have "
+#~ "been set, the mosaic will be "
+#~ "rendered on the fly. Multiple color "
+#~ "combinations can be displayed (see the"
+#~ " following figures)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You cannot export a recipe as an"
+#~ " asset or a :code:`.tiff` file "
+#~ "without a small computation quota (if"
+#~ " you are a new user, see "
+#~ ":doc:`../setup/resource`)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Select the :btn:`<fa-solid fa-cloud-"
+#~ "arrow-down>` tab, which will display "
+#~ "the **Retrieve** pane, where you can "
+#~ "select which bands or indexes to "
+#~ "download, as well as specify the "
+#~ "output scale and destination."
+#~ msgstr ""
+
+#~ msgid "Bands"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Select the band(s) to export in "
+#~ "the mosaic. There is no maximum "
+#~ "number; however, exporting useless bands "
+#~ "will increase the size and time of"
+#~ " the output."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "There is no fixed rule to band "
+#~ "selection. Every index will be more "
+#~ "useful to the type of analysis you"
+#~ " are performing. The knowledge of the"
+#~ " study area, evolution expected and "
+#~ "careful selection of an adapted band "
+#~ "combination will improve the quality of"
+#~ " downstream analysis."
+#~ msgstr ""
+
+#~ msgid ""
+#~ ":guilabel:`NDVI`: `Normalized difference vegetation"
+#~ " index "
+#~ "<https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index>`__"
+#~ msgstr ""
+
+#~ msgid ""
+#~ ":guilabel:`NDMI`: `Normalized difference moisture"
+#~ " index <http://dx.doi.org/10.1016/S0034-4257(01)00318-2>`__"
+#~ msgstr ""
+
+#~ msgid ""
+#~ ":guilabel:`NDWI`: `Normalized difference water "
+#~ "index "
+#~ "<https://en.wikipedia.org/wiki/Normalized_difference_water_index>`__"
+#~ msgstr ""
+
+#~ msgid ""
+#~ ":guilabel:`EVI`: `Enhanced vegetation index "
+#~ "<doi:10.1016/S0034-4257(02)00096-2>`__"
+#~ msgstr ""
+
+#~ msgid ":guilabel:`EVI2`: Two-band EVI (Enhanced vegetation index)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ ":guilabel:`SAVI`: `Soil-adjusted vegetation "
+#~ "index <http://dx.doi.org/10.1016/0034-4257(88)90106-X>`__"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You can set a custom scale for "
+#~ "exportation by changing the value in "
+#~ "the :code:`Scale` field. Requesting a "
+#~ "smaller resolution than the image's "
+#~ "native resolution will not improve the"
+#~ " quality of the output, only its "
+#~ "size (note that PlanetLab data's native"
+#~ " resolution is 3.0–4.1 m [altitude-"
+#~ "dependent ground sample distance; `see "
+#~ "more info "
+#~ "<https://assets.planet.com/docs/Planet_Combined_Imagery_Product_Specs_letter_screen.pdf>`__])."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You can export the mosaic composition"
+#~ " to the :guilabel:`SEPAL workspace` or "
+#~ "to :guilabel: GEE as an `Asset`."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "In both cases, the same image will"
+#~ " be exported; however, for the "
+#~ "former, the image will be exported "
+#~ "in :code:`.tif` format to the "
+#~ ":code:`Downloads` SEPAL folder; for the "
+#~ "latter, the image will be exported "
+#~ "to your GEE account **Assets** list."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "If :guilabel:`GEE Asset` is not "
+#~ "displayed, your GEE account is not "
+#~ "connected to SEPAL (see `Connect SEPAL"
+#~ " to GEE <../setup/gee.html>`__)."
+#~ msgstr ""
+
+#~ msgid "Select :btn:`<fa-solid fa-check> Apply` to start the download process."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Once the download process is complete,"
+#~ " access the data in your SEPAL "
+#~ "folders, stored in :code:`Downloads` in "
+#~ "the following format:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Understanding how images are stored in"
+#~ " a Planet mosaic is only required "
+#~ "if you want to use them manually."
+#~ " SEPAL applications are bound to this"
+#~ " tiling system and can digest this"
+#~ " information for you."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The data are stored in a folder"
+#~ " using the previously chosen name of"
+#~ " the Planet mosaic (as described in"
+#~ " the **Start** section of this "
+#~ "article). Since the data is spatially"
+#~ " too big to be exported at "
+#~ "once, it is divided into smaller "
+#~ "pieces and reassembled in a :code:`<PM"
+#~ " name>_<gee tile id>.vrt` file."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The full folder with consistent tree "
+#~ "hierarchy is required to read the "
+#~ ":code:`.vrt` file."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Now that you have downloaded the "
+#~ "Planet mosaic to your SEPAL account "
+#~ "and/or GEE account, it can be "
+#~ "retrieved to your computer using "
+#~ "`FileZilla <../setup.filezilla.html>`__ or used "
+#~ "in other SEPAL workflows."
 #~ msgstr ""
 

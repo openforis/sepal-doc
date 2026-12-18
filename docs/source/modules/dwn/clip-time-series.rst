@@ -142,10 +142,6 @@ Using the :code:`planet` driver, three types of mosaics can be selected (and mix
 -   **NICFI monthly mosaics**
 -   **Other** (any other mosaics associated with the user API key)
 
-.. warning::
-
-    The `NICFI Satellite Data Program ended <https://www.nicfi.no/?p=16664>`__ on 23 January 2025, and free access to the NICFI Planet basemaps was discontinued at the end of March 2025. The NICFI mosaics are therefore no longer available: only the mosaics associated with your own Planet API key can be used. In the current version of the module, they are listed under the **NICFI monthly** heading.
-
 Thumbnails
 **********
 

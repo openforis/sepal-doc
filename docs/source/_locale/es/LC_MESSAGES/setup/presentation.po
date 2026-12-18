@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  sepal-doc\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-13 11:34+0000\n"
+"POT-Creation-Date: 2026-12-16 15:07+0000\n"
 "PO-Revision-Date: 2024-03-07 08:55+0000\n"
 "Last-Translator: \n"
 "Language: es_ES\n"
@@ -12,7 +12,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: ../../source/setup/presentation.rst:2
 msgid "Introduction to SEPAL"
@@ -293,8 +293,9 @@ msgstr ""
 
 #: ../../source/setup/presentation.rst:131
 msgid ""
-"**Planet mosaic**: Create a mosaic using NICFI–Planet basemaps (if you "
-"have permission from NICFI-Planet)."
+"**Planet mosaic**: Create a mosaic using your own Planet data in GEE "
+"(free NICFI–Planet basemaps are no longer available since the end of the "
+"NICFI program in 2025)."
 msgstr ""
 
 #: ../../source/setup/presentation.rst:132
@@ -1192,5 +1193,11 @@ msgstr ""
 #~ "can follow the instance start-up "
 #~ "steps again to select a larger "
 #~ "instance, if necessary."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Planet mosaic**: Create a mosaic using"
+#~ " NICFI–Planet basemaps (if you have "
+#~ "permission from NICFI-Planet)."
 #~ msgstr ""
 

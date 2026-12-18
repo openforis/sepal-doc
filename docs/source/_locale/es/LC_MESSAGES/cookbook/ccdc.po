@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  sepal-doc\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 13:18+0000\n"
+"POT-Creation-Date: 2026-12-16 15:07+0000\n"
 "PO-Revision-Date: 2024-03-07 08:54+0000\n"
 "Last-Translator: \n"
 "Language: es_ES\n"
@@ -230,7 +230,7 @@ msgid ""
 "used as data inputs – if you have a valid Planet API key)."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:119 ../../source/cookbook/ccdc.rst:196
+#: ../../source/cookbook/ccdc.rst:119 ../../source/cookbook/ccdc.rst:194
 msgid "Optical data"
 msgstr ""
 
@@ -307,7 +307,7 @@ msgstr ""
 msgid "If in doubt, use the default option (all color bands except blue)."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:155 ../../source/cookbook/ccdc.rst:234
+#: ../../source/cookbook/ccdc.rst:155 ../../source/cookbook/ccdc.rst:232
 msgid "Radar data"
 msgstr ""
 
@@ -322,15 +322,15 @@ msgid ""
 ":code:`VH` band.)"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:166 ../../source/cookbook/ccdc.rst:278
+#: ../../source/cookbook/ccdc.rst:166 ../../source/cookbook/ccdc.rst:276
 msgid "Planet data"
 msgstr ""
 
 #: ../../source/cookbook/ccdc.rst:168
 msgid ""
 "For the creation of a CCDC asset based on *Planet* data, you have the "
-"choice of either selecting **Planet custom basemaps** (including NICFI "
-"Level 1 data) or **Planet daily imagery**."
+"choice of either selecting **Planet custom basemaps** or **Planet daily "
+"imagery**."
 msgstr ""
 
 #: ../../source/cookbook/ccdc.rst:178
@@ -340,35 +340,24 @@ msgid ""
 "field)."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:180
-msgid ""
-"In case you want to use *NICFI Level-1 basemaps*, use already existing "
-"assets within GEE, given that you enabled the access feature (see `this "
-"article <https://docs.sepal.io/en/latest/setup/nicfi.html>`_). The NICFI "
-"Level-1 assets are organized by continent and have the following asset "
-"IDs:"
-msgstr ""
-
 #: ../../source/cookbook/ccdc.rst:182
-msgid "projects/planet-nicfi/assets/basemaps/africa"
+msgid ""
+"The `NICFI Satellite Data Program ended "
+"<https://www.nicfi.no/?p=16664>`__ on 23 January 2025, and free access to"
+" the NICFI Planet basemaps was discontinued at the end of March 2025. The"
+" NICFI Level-1 basemap assets in GEE (:code:`projects/planet-"
+"nicfi/assets/basemaps/africa`, :code:`.../asia` and :code:`.../americas`)"
+" can therefore no longer be used: you will need your own Planet data in "
+"GEE to create a CCDC asset from Planet imagery."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:183
-msgid "projects/planet-nicfi/assets/basemaps/asia"
-msgstr ""
-
-#: ../../source/cookbook/ccdc.rst:184
-msgid "projects/planet-nicfi/assets/basemaps/americas"
+#: ../../source/cookbook/ccdc.rst:186
+msgid ""
+"For data ordered through the Planet API (i.e. daily imagery or custom "
+"basemaps), you can specify GEE as the download location."
 msgstr ""
 
 #: ../../source/cookbook/ccdc.rst:188
-msgid ""
-"For data ordered through the Planet API (i.e. daily imagery or custom "
-"basemaps other than NICFI Level 1 data), you can specify GEE as the "
-"download location."
-msgstr ""
-
-#: ../../source/cookbook/ccdc.rst:190
 msgid ""
 "Using CCDC with Planet has not been explored widely, so the optimal "
 "selection of the breakpoint bands depends on testing it out. However, in "
@@ -376,31 +365,31 @@ msgid ""
 "and near-infrared (NIR) bands to get started."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:193
+#: ../../source/cookbook/ccdc.rst:191
 msgid "Pre-processing options"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:200
+#: ../../source/cookbook/ccdc.rst:198
 msgid "This section is optional (as these parameters are set by default)."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:202
+#: ../../source/cookbook/ccdc.rst:200
 msgid "Correction: :code:`None`"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:203
+#: ../../source/cookbook/ccdc.rst:201
 msgid "Cloud detection: :guilabel:`QA bands`, :guilabel:`Cloud score`"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:204
+#: ../../source/cookbook/ccdc.rst:202
 msgid "Cloud masking: :guilabel:`Moderate`"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:205
+#: ../../source/cookbook/ccdc.rst:203
 msgid "Snow masking: :guilabel:`On`"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:207
+#: ../../source/cookbook/ccdc.rst:205
 msgid ""
 "Multiple pre-processing parameters can be set to improve the quality of "
 "provided images. SEPAL has gathered four of them in the form of these "
@@ -409,68 +398,68 @@ msgid ""
 "<https://github.com/openforis/sepal/issues/new/choose>`__."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:209
+#: ../../source/cookbook/ccdc.rst:207
 msgid "**Correction**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:211
+#: ../../source/cookbook/ccdc.rst:209
 msgid ""
 ":guilabel:`Surface reflectance`: Use scenes' atmospherically corrected "
 "surface reflectance"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:212
+#: ../../source/cookbook/ccdc.rst:210
 msgid ""
 ":guilabel:`BRDF correction`: Correct for *bidirectional reflectance "
 "distribution function* (BRDF) effects."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:214
+#: ../../source/cookbook/ccdc.rst:212
 msgid "**Cloud detection**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:216
+#: ../../source/cookbook/ccdc.rst:214
 msgid ":guilabel:`QA bands`: Use precreated QA bands from datasets."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:217
+#: ../../source/cookbook/ccdc.rst:215
 msgid ":guilabel:`Cloud score`: Use cloud scoring algorithm."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:219
+#: ../../source/cookbook/ccdc.rst:217
 msgid "**Cloud masking**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:221
+#: ../../source/cookbook/ccdc.rst:219
 msgid ""
 ":guilabel:`Moderate`: Rely only on image source QA bands for cloud "
 "masking."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:222
+#: ../../source/cookbook/ccdc.rst:220
 msgid ""
 ":guilabel:`Aggressive`: Rely on image source QA bands and a cloud scoring"
 " algorithm for cloud masking. This will probably mask some built-up areas"
 " and other bright features."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:224
+#: ../../source/cookbook/ccdc.rst:222
 msgid "**Snow masking**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:226
+#: ../../source/cookbook/ccdc.rst:224
 msgid ""
 ":guilabel:`On`: Mask snow (this tends to leave some pixels with shadowy "
 "snow)."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:227
+#: ../../source/cookbook/ccdc.rst:225
 msgid ""
 ":guilabel:`Off`: Don't mask snow (some clouds might get misclassified as "
 "snow; therefore, disabling snow masking might lead to cloud artefacts)."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:236
+#: ../../source/cookbook/ccdc.rst:234
 msgid ""
 "The default parameters (see following figure on the left) are optimized "
 "for performance and coverage, rather than for the highest quality data. "
@@ -478,11 +467,11 @@ msgid ""
 "figure on the right)."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:250
+#: ../../source/cookbook/ccdc.rst:248
 msgid "**Orbit selection**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:252
+#: ../../source/cookbook/ccdc.rst:250
 msgid ""
 "The orbit selection for radar satellites refers to the flight direction "
 "of the satellite (different for the sun-adverted and sun-facing sides of "
@@ -493,18 +482,18 @@ msgid ""
 "not acquire data constantly."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:254
+#: ../../source/cookbook/ccdc.rst:252
 msgid ""
 "In the case of the Sentinel-1 mission, areas outside Europe are usually "
 "only covered by either one or the other (see following figure to "
 "determine which orbit direction your AOI is covered by)."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:256
+#: ../../source/cookbook/ccdc.rst:254
 msgid "Sentinel-1 observation scenario"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:263
+#: ../../source/cookbook/ccdc.rst:261
 msgid ""
 "While you can select both orbits to err on the side of caution, marginal "
 "areas that are covered by both orbits might result in different models "
@@ -514,11 +503,11 @@ msgid ""
 "orbits, select both."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:265
+#: ../../source/cookbook/ccdc.rst:263
 msgid "**Geometric correction**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:267
+#: ../../source/cookbook/ccdc.rst:265
 msgid ""
 "Setting the **Geometric correction** to :guilabel:`TERRAIN` will correct "
 "for distortions of the radar backscatter signal along slopes. This is "
@@ -526,11 +515,11 @@ msgid ""
 "retrieval, and is therefore *highly recommended*."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:269
+#: ../../source/cookbook/ccdc.rst:267
 msgid "**Speckle-filtering**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:271
+#: ../../source/cookbook/ccdc.rst:269
 msgid ""
 "Speckle filtering is a common step in radar remote sensing; it reduces "
 "the random noise within radar imagery. While CCDC already has a very "
@@ -541,11 +530,11 @@ msgid ""
 "considerable amount of time; in some cases, it may even fail."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:273
+#: ../../source/cookbook/ccdc.rst:271
 msgid "**Outlier removal**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:275
+#: ../../source/cookbook/ccdc.rst:273
 msgid ""
 "Sentinel-1 data is prone to some rare artifacts, such as interferences "
 "from other radio wave sources or heavy rainfall events. SEPAL offers the "
@@ -555,18 +544,18 @@ msgid ""
 "therefore not recommended."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:280
+#: ../../source/cookbook/ccdc.rst:278
 msgid ""
 "Pre-processing parameters of Planet data are similar to the "
 "Landsat/Sentinel-2 options. The default parameters reflect a quite "
 "aggressive approach to cloud removal (see following figure)."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:290
+#: ../../source/cookbook/ccdc.rst:288
 msgid "**Histogram matching**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:292
+#: ../../source/cookbook/ccdc.rst:290
 msgid ""
 "Histogram matching is disabled by default. This is ok when dealing with "
 "already pre-processed monthly basemaps; however, if the collection is "
@@ -575,15 +564,15 @@ msgid ""
 "image."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:295
+#: ../../source/cookbook/ccdc.rst:293
 msgid "CCDC parameters"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:298
+#: ../../source/cookbook/ccdc.rst:296
 msgid "Presets"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:299
+#: ../../source/cookbook/ccdc.rst:297
 msgid ""
 "Behind :guilabel:`OPT`, you can find three basic presets of CCDC "
 "parameters. The selection of presets can be interpreted as selecting the "
@@ -591,7 +580,7 @@ msgid ""
 "detection."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:309
+#: ../../source/cookbook/ccdc.rst:307
 msgid ""
 "The parameters of :guilabel:`CONSERVATIVE` are favoring commission over "
 "omission error rate in the breakpoint detection (i.e. aiming at high user"
@@ -601,7 +590,7 @@ msgid ""
 "omission error."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:311
+#: ../../source/cookbook/ccdc.rst:309
 msgid ""
 "The parameters of :guilabel:`MODERATE` are trying to balance commission "
 "and omission errors in the breakpoint detection. In other words, CCDC is "
@@ -610,7 +599,7 @@ msgid ""
 "negative detection rate."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:313
+#: ../../source/cookbook/ccdc.rst:311
 msgid ""
 "The parameters of :guilabel:`AGGRESSIVE` are favoring omission over "
 "commission error rate in the breakpoint detection (i.e. aiming at high "
@@ -620,7 +609,7 @@ msgid ""
 "lot of falsely detected change."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:317
+#: ../../source/cookbook/ccdc.rst:315
 msgid ""
 "If you have chosen the color bands for breakpoint detection within the "
 "**Sensor** menu, go to the advanced options using the :guilabel:`MORE` "
@@ -628,31 +617,31 @@ msgid ""
 ":guilabel:`TMASK BANDS`."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:320
+#: ../../source/cookbook/ccdc.rst:318
 msgid "Advanced options"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:321
+#: ../../source/cookbook/ccdc.rst:319
 msgid ""
 "More advanced users have the possibility of manually setting all of the "
 "actual CCDC parameters by selecting the :guilabel:`MORE` button."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:331
+#: ../../source/cookbook/ccdc.rst:329
 msgid "**Date format**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:333
+#: ../../source/cookbook/ccdc.rst:331
 msgid ""
 "This option allows saving the dates in various formats (by default, SEPAL"
 " deals with :guilabel:`FRACTIONAL YEARS` in all CCDC-related recipes)."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:335
+#: ../../source/cookbook/ccdc.rst:333
 msgid "**TMASK BANDS**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:337
+#: ../../source/cookbook/ccdc.rst:335
 msgid ""
 "The bands selected here are used for additional multitemporal filtering "
 "of cloud-affected pixels that have not been identified as such throughout"
@@ -661,11 +650,11 @@ msgid ""
 "recommended."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:339
+#: ../../source/cookbook/ccdc.rst:337
 msgid "**Min observations**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:341
+#: ../../source/cookbook/ccdc.rst:339
 msgid ""
 "This is the number of observations needed before a break is actually "
 "confirmed based on its temporal behaviour. A low number will lead to more"
@@ -675,11 +664,11 @@ msgid ""
 "temporal segments. Usually, a number between 4 and 8 is recommended."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:343
+#: ../../source/cookbook/ccdc.rst:341
 msgid "**Chi-Square probability**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:345
+#: ../../source/cookbook/ccdc.rst:343
 msgid ""
 "The Chi-Square test will check whether an observation is part of the "
 "general statistical distribution of the time series. A low value of Chi-"
@@ -691,21 +680,21 @@ msgid ""
 "therefore lowering the commission error rate."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:347
+#: ../../source/cookbook/ccdc.rst:345
 msgid "**Min number of years scaler**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:349
+#: ../../source/cookbook/ccdc.rst:347
 msgid ""
 "This parameter determines the minimum length of any inner-temporal "
 "segment."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:351
+#: ../../source/cookbook/ccdc.rst:349
 msgid "**LAMBDA**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:353
+#: ../../source/cookbook/ccdc.rst:351
 msgid ""
 "The LAMBDA parameter is part of the LASSO regression used for modelling "
 "the time series. It is used to generalize the model, thereby improving "
@@ -721,53 +710,53 @@ msgid ""
 " neither overfitting nor underfitting will be around this number."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:355
+#: ../../source/cookbook/ccdc.rst:353
 msgid "**Max iterations**"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:357
+#: ../../source/cookbook/ccdc.rst:355
 msgid ""
 "The iterations for the maximum number of runs for LASSO regression "
 "convergence. If set to 0, regular OLS is used instead of LASSO."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:362
+#: ../../source/cookbook/ccdc.rst:360
 msgid "On-the-fly pixel analysis"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:364
+#: ../../source/cookbook/ccdc.rst:362
 msgid ""
 "Select the :btn:`<fa-solid fa-chart-area>` button to start the plotting "
 "tool (**1**)."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:366
+#: ../../source/cookbook/ccdc.rst:364
 msgid ""
 "Move the pointer to the main map; the pointer will be transformed into "
 ":icon:`fa-solid fa-plus` (**2**)."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:368
+#: ../../source/cookbook/ccdc.rst:366
 msgid ""
 "Click anywhere in the AOI to plot data for this specific location in the "
 "pop-up window that appears. The plotting area (**3**) is dynamic and can "
 "be customized by the user."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:370
+#: ../../source/cookbook/ccdc.rst:368
 msgid ""
 "Select the observation feature by selecting one of the available measures"
 " in the dropdown selector in the upper-left corner (**4**). The available"
 " bands are the same as those previously described."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:372
+#: ../../source/cookbook/ccdc.rst:370
 msgid ""
 "Using the slider (**5**), the temporal width displayed can be changed. It"
 " cannot exceed the start and/or end date of the time series."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:374
+#: ../../source/cookbook/ccdc.rst:372
 msgid ""
 "On the main graph, the orange lines show the CCDC-modelled time series. "
 "Each of the blue points represents an actual observation. Hover over the "
@@ -776,7 +765,7 @@ msgid ""
 "specific segment."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:383
+#: ../../source/cookbook/ccdc.rst:381
 msgid ""
 "The plot feature is retrieving information from GEE on the fly and "
 "serving it in an interactive window. This operation can take time "
@@ -785,22 +774,22 @@ msgid ""
 "spinning wheel, wait up to two minutes to see the data displayed."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:386
+#: ../../source/cookbook/ccdc.rst:384
 msgid "Export"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:390
+#: ../../source/cookbook/ccdc.rst:388
 msgid ""
 "You cannot export a recipe as an asset or a :code:`.tiff` file without a "
 "small computation quota (if you are a new user, see "
 ":doc:`../setup/resource`)."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:393
+#: ../../source/cookbook/ccdc.rst:391
 msgid "Initiate the export task"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:395
+#: ../../source/cookbook/ccdc.rst:393
 msgid ""
 "Select the :btn:`<fa-solid fa-cloud-arrow-down>` button to open the "
 "export dialogue. Here you can select the bands to retrieve and the scale "
@@ -809,7 +798,7 @@ msgid ""
 "repository)."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:397
+#: ../../source/cookbook/ccdc.rst:395
 msgid ""
 "If the area covered is relatively small and you have enough storage quota"
 " left, you can generously select most of the bands relevant for land "
@@ -818,7 +807,7 @@ msgid ""
 " following figure on the right for a suggested starting point)."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:399
+#: ../../source/cookbook/ccdc.rst:397
 msgid ""
 "The scale parameter depends on the data selected and the level of detail "
 "you will need for further analysis. Landsat-based assets are usually "
@@ -826,11 +815,11 @@ msgid ""
 "nine times more space compared to 30 m resolution."
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:412
+#: ../../source/cookbook/ccdc.rst:410
 msgid "Exportation status"
 msgstr ""
 
-#: ../../source/cookbook/ccdc.rst:414
+#: ../../source/cookbook/ccdc.rst:412
 msgid ""
 "Follow the export in the **Tasks** tab (lower-left corner). For more "
 "information, see :doc:`../feature/tasks`."
@@ -2168,5 +2157,42 @@ msgstr ""
 #~ "When the task is finished, the "
 #~ "frame will be displayed in green "
 #~ "(see second image below)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "For the creation of a CCDC asset"
+#~ " based on *Planet* data, you have "
+#~ "the choice of either selecting **Planet"
+#~ " custom basemaps** (including NICFI Level"
+#~ " 1 data) or **Planet daily imagery**."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "In case you want to use *NICFI "
+#~ "Level-1 basemaps*, use already existing "
+#~ "assets within GEE, given that you "
+#~ "enabled the access feature (see `this"
+#~ " article "
+#~ "<https://docs.sepal.io/en/latest/setup/nicfi.html>`_). The "
+#~ "NICFI Level-1 assets are organized by"
+#~ " continent and have the following "
+#~ "asset IDs:"
+#~ msgstr ""
+
+#~ msgid "projects/planet-nicfi/assets/basemaps/africa"
+#~ msgstr ""
+
+#~ msgid "projects/planet-nicfi/assets/basemaps/asia"
+#~ msgstr ""
+
+#~ msgid "projects/planet-nicfi/assets/basemaps/americas"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "For data ordered through the Planet "
+#~ "API (i.e. daily imagery or custom "
+#~ "basemaps other than NICFI Level 1 "
+#~ "data), you can specify GEE as the"
+#~ " download location."
 #~ msgstr ""
 
