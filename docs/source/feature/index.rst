@@ -14,4 +14,5 @@ SEPAL features include:
     Optical bands<optical_bands>
     Radar bands<radar_bands>
     Visualization<visualization>
+    Export destinations<destination>
     Tasks<tasks>

@@ -229,7 +229,7 @@ Retrieve
 
 .. important::
 
-    You cannot retrieve a time series to your SEPAL workspace without a small computation quota. If you are a new user, see :doc:`../setup/resource`.
+    You cannot retrieve a time series to your SEPAL workspace without a small computation quota. If you are a new user, see :doc:`../setup/resource`. When your SEPAL budget is not sufficient, the :btn:`<fa-solid fa-cloud-arrow-down>` button is disabled; hover over it to see why.
 
 In the upper-right corner, select the :btn:`<fa-solid fa-cloud-arrow-down>` button to open the **Retrieve** panel, where you can select the exportation parameters. A time series is always retrieved to your **SEPAL workspace**.
 
@@ -265,17 +265,7 @@ Select :guilabel:`SITS files` to also create, for every acquisition date, a :cod
 Destination
 ^^^^^^^^^^^
 
--   **Workspace path**: the destination folder in your SEPAL workspace. By default, :code:`downloads/<recipe name>`, or :code:`downloads/<project name>/<recipe name>` if the recipe belongs to a project.
--   **Filename prefix**: added to the name of every exported file. By default, the recipe name.
-
-Select :guilabel:`More` to show additional export settings:
-
--   **Tile size**: the AOI is split into tiles of this size, in degrees (default **2**). Each tile is exported in its own folder.
--   **Shard size**: the size, in pixels, of the pieces GEE breaks the image into for processing (default **256**).
--   **File dimensions multiple**: the maximum size of each exported file, as a multiple of the shard size (default **2**, i.e. files of up to 512 x 512 pixels).
--   **CRS** and **CRS transform**: the coordinate reference system and, optionally, the affine transform of the exported images.
-
-The default values are suitable in most cases; reduce the tile or shard size if the export runs out of memory.
+A time series can only be exported to your :guilabel:`SEPAL workspace`, so the **Destination** field is not displayed. For the **Workspace path**, **Filename prefix** and the :guilabel:`More` settings, see the :doc:`Export destinations page <../feature/destination>`.
 
 Select :guilabel:`Retrieve` to start the export process.
 

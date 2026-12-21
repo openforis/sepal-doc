@@ -103,7 +103,7 @@ Export
 
 .. important::
 
-    You cannot export a recipe as an asset or a :code:`.tiff` file without a small computation quota (if you are a new user, see :doc:`../setup/resource`).
+    You cannot export a recipe as an asset or a :code:`.tif` file without a small computation quota. If you are a new user, see :doc:`../setup/resource`. When your SEPAL budget is not sufficient, the :btn:`<fa-solid fa-cloud-arrow-down>` button is disabled; hover over it to see why.
 
 Select the :icon:`fa-solid fa-cloud-arrow-down` tab to open the **Retrieve** pane, where you can select the **Exportation parameters**.
 
@@ -120,21 +120,47 @@ Select the band to export in the recipe. You will have access to :guilabel:`tran
 Scale
 """""
 
-You can set a custom scale for exportation by changing the value of the slider (m). Requesting a smaller resolution than an image's native resolution will not improve the quality of the output, just its size, so keep in mind that the native resolution of Sentinel data is 10 m and Landsat is 30 m.
+The default scale is **30 m**. Requesting a smaller scale than the native resolution of the data (e.g. 10 m for Sentinel-2, 30 m for Landsat) will not improve the quality of the output, just its size.
 
 Destination
 """""""""""
 
-You can export the image to :guilabel:`SEPAL workspace` or to :guilabel:`GEE asset`. The same image will be exported, but in the first case, you will find it in :code:`.tif` format in the :code:`Downloads` folder; in the second case, the image will be exported to your GEE account **Asset** list.
+A class change can be exported to a :guilabel:`Google Earth Engine asset`, :guilabel:`Google Drive` or your :guilabel:`SEPAL workspace`. For the settings of each destination, see the :doc:`Export destinations page <../feature/destination>`.
 
-.. attention::
-
-    If :guilabel:`GEE asset` is not displayed, your GEE account is not connected to your SEPAL account (see :doc:`../setup/gee`).
-
-Select :guilabel:`apply` to start the download process.
+Select :guilabel:`Retrieve` to start the export process.
 
 Exportation status
 """"""""""""""""""
 
 Follow the export in the **Tasks** tab (lower-left corner). For more information, see :doc:`../feature/tasks`.
+
+Access
+""""""
+
+Once the export to the SEPAL workspace is complete, you can access the data in your SEPAL folders. By default, the data are stored in the :code:`downloads` folder using the following format:
+
+.. code-block::
+
+    .
+    └── downloads/
+        └── <recipe name>/
+            ├── <prefix>-<gee tile id>.tif
+            ├── <prefix>-<gee tile id>.tif
+            ├── ...
+            ├── <prefix>-<gee tile id>.tif
+            └── <prefix>.vrt
+
+.. note::
+
+    Understanding how images are stored in a class change is only required if you want to manually use them. The SEPAL applications are bound to this tiling system and can digest the information for you.
+
+The data are stored in a folder named after the recipe. Large images are too big to be exported as a single file, so they are divided into smaller tiles (:code:`.tif` files), which are brought back together by a :code:`<prefix>.vrt` file, where :code:`<prefix>` is the **Filename prefix** (by default, the recipe name).
+
+.. tip::
+
+    The full folder, with all its files, is required to read the :code:`.vrt` file.
+
+.. important::
+
+    Now that you have exported the class change to your SEPAL workspace, it can be downloaded to your computer using `file exchange options <../setup/filezilla.html>`__ or used in other SEPAL workflows.
 
