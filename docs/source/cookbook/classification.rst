@@ -638,7 +638,7 @@ Export
 
 .. important::
 
-    You cannot export a recipe as an asset or a :code:`.tif` file without a small computation quota. If you are a new user, see :doc:`../setup/resource`.
+    You cannot export a recipe as an asset or a :code:`.tif` file without a small computation quota. If you are a new user, see :doc:`../setup/resource`. When your SEPAL budget is not sufficient, the :btn:`<fa-solid fa-cloud-arrow-down>` button is disabled; hover over it to see why.
 
 Start download
 ^^^^^^^^^^^^^^
@@ -657,20 +657,12 @@ You need to select the band(s) to export. There is no maximum number of bands, b
 Scale
 """""
 
-You can set a custom scale for exportation by selecting a value in metres (m) (note that requesting a smaller resolution than the images' native resolution will not improve the quality of the output – just its size – keep in mind that the native resolution of Sentinel data is 10 m, while Landsat is 30 m).
+The default scale is **30 m**. Requesting a smaller scale than the native resolution of the data (e.g. 10 m for Sentinel-2, 30 m for Landsat) will not improve the quality of the output, just its size.
 
 Destination
 """""""""""
 
-Choose a single destination for the export:
-
--   :guilabel:`SEPAL workspace`: the image is written to your SEPAL files in :code:`.tif` format (by default in the :code:`Downloads` folder).
--   :guilabel:`Google Earth Engine asset`: the image is exported to your GEE account as an asset. You can export it either as a single :guilabel:`Image` or as an :guilabel:`Image collection` (tiled, which is better suited to large exports), and set its sharing to :guilabel:`Private` or :guilabel:`Public`.
--   :guilabel:`Google Drive`: the image is exported to the Google Drive of the connected Google account.
-
-.. note::
-
-    The :guilabel:`Google Earth Engine asset` and :guilabel:`Google Drive` destinations are only displayed when a Google account is connected to SEPAL. If they are missing, please refer to `Connect SEPAL to GEE <../setup/gee.html>`__.
+A classification can be exported to a :guilabel:`Google Earth Engine asset`, :guilabel:`Google Drive` or your :guilabel:`SEPAL workspace`. For the settings of each destination, see the :doc:`Export destinations page <../feature/destination>`.
 
 Select :guilabel:`Retrieve` to start the export process.
 
@@ -682,25 +674,29 @@ Follow the export in the **Tasks** tab (lower-left corner). For more information
 Access
 ^^^^^^
 
-Once the download process is done, you can access the data in your **SEPAL folders**. The data will be stored in the :code:`Downloads` folder using the following format:
+Once the export to the SEPAL workspace is complete, you can access the data in your SEPAL folders. By default, the data are stored in the :code:`downloads` folder using the following format:
 
 .. code-block::
 
     .
     └── downloads/
-        └── <CLASSIF name>/
-            ├── <CLASSIF name>_<gee tile id>.tif
-            ├── <CLASSIF name>_<gee tile id>.tif
+        └── <recipe name>/
+            ├── <prefix>-<gee tile id>.tif
+            ├── <prefix>-<gee tile id>.tif
             ├── ...
-            ├── <CLASSIF name>_<gee tile id>.tif
-            └── <CLASSIF name>_<gee tile id>.vrt
+            ├── <prefix>-<gee tile id>.tif
+            └── <prefix>.vrt
 
 .. note::
 
-    Understanding how images are stored in an optical mosaic is only required if you want to manually use them. The SEPAL applications are bound to this tiling system and can digest this information for you.
+    Understanding how images are stored in a classification is only required if you want to manually use them. The SEPAL applications are bound to this tiling system and can digest the information for you.
 
-The data are stored in a folder using the name of the optical mosaic as it was created in the first section of this article. As the data are spatially too big to be exported at once, they are divided into smaller pieces and brought back together in a :code:`<MO name>_<gee tile id>.vrt` file.
+The data are stored in a folder named after the recipe. Large images are too big to be exported as a single file, so they are divided into smaller tiles (:code:`.tif` files), which are brought back together by a :code:`<prefix>.vrt` file, where :code:`<prefix>` is the **Filename prefix** (by default, the recipe name).
 
 .. tip::
 
-    The full folder with a consistent tree folder is required to read the `.vrt`.
+    The full folder, with all its files, is required to read the :code:`.vrt` file.
+
+.. important::
+
+    Now that you have exported the classification to your SEPAL workspace, it can be downloaded to your computer using `file exchange options <../setup/filezilla.html>`__ or used in other SEPAL workflows.

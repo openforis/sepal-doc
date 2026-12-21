@@ -8,6 +8,7 @@ DOCNAMES = {
     "developers/ssh_session",
     "setup/ssh_keys",
     "setup/session_storage",
+    "feature/destination",
     "cookbook/ccdc",
     "cookbook/ccdc_slice",
     "cookbook/class_change",

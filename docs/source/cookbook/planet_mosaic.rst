@@ -178,7 +178,7 @@ Retrieve
 
 .. important::
 
-    You cannot export a recipe as an asset or a :code:`.tif` file without a small computation quota. If you are a new user, see :doc:`../setup/resource`.
+    You cannot export a recipe as an asset or a :code:`.tif` file without a small computation quota. If you are a new user, see :doc:`../setup/resource`. When your SEPAL budget is not sufficient, the :btn:`<fa-solid fa-cloud-arrow-down>` button is disabled; hover over it to see why.
 
 In the upper-right corner, select the :btn:`<fa-solid fa-cloud-arrow-down>` button to open the **Retrieve** panel, where you can select the exportation parameters.
 
@@ -223,17 +223,7 @@ You can set a custom scale for exportation by selecting a value in metres (m). T
 Destination
 ^^^^^^^^^^^
 
-Choose a single destination for the export:
-
--   :guilabel:`Google Earth Engine asset`: the image is exported to your GEE account as an asset. You can export it either as a single **Image** or as an **Image collection** (tiled, which is better suited to large exports), and set its sharing to **Private** or **Public**. The **Asset ID** field defines where the asset is saved in your GEE account.
--   :guilabel:`Google Drive`: the image is exported to the Google Drive of the connected Google account.
--   :guilabel:`SEPAL workspace`: the image is written to your SEPAL files in :code:`.tif` format. The **Workspace path** defines the destination folder (by default :code:`downloads/<recipe name>`, or :code:`downloads/<project name>/<recipe name>` if the recipe belongs to a project), and the **Filename prefix** is added to the name of every exported file (by default, the recipe name).
-
-.. note::
-
-    The **Google Earth Engine asset** and **Google Drive** destinations are only displayed when a Google account is connected to SEPAL. If they are missing, please refer to `Connect SEPAL to GEE <../setup/gee.html>`__.
-
-Select :guilabel:`More` to show additional export settings (e.g. **Shard size**, **Tile size**, **CRS** and **CRS transform**). The default values are suitable in most cases; reduce the shard or tile size if the export runs out of memory.
+A Planet mosaic can be exported to a :guilabel:`Google Earth Engine asset`, :guilabel:`Google Drive` or your :guilabel:`SEPAL workspace`. For the settings of each destination, see the :doc:`Export destinations page <../feature/destination>`.
 
 Select :guilabel:`Retrieve` to start the export process.
 
@@ -252,17 +242,17 @@ Once the export to the SEPAL workspace is complete, you can access the data in y
     .
     └── downloads/
         └── <recipe name>/
-            ├── <recipe name>_<gee tile id>.tif
-            ├── <recipe name>_<gee tile id>.tif
+            ├── <prefix>-<gee tile id>.tif
+            ├── <prefix>-<gee tile id>.tif
             ├── ...
-            ├── <recipe name>_<gee tile id>.tif
-            └── <recipe name>.vrt
+            ├── <prefix>-<gee tile id>.tif
+            └── <prefix>.vrt
 
 .. note::
 
     Understanding how images are stored in a Planet mosaic is only required if you want to manually use them. The SEPAL applications are bound to this tiling system and can digest the information for you.
 
-The data are stored in a folder named after the recipe (see `Start`_). Large images are too big to be exported as a single file, so they are divided into smaller tiles (:code:`.tif` files), which are brought back together by a :code:`<recipe name>.vrt` file.
+The data are stored in a folder named after the recipe. Large images are too big to be exported as a single file, so they are divided into smaller tiles (:code:`.tif` files), which are brought back together by a :code:`<prefix>.vrt` file, where :code:`<prefix>` is the **Filename prefix** (by default, the recipe name).
 
 .. tip::
 

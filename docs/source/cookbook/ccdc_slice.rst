@@ -155,14 +155,12 @@ Export
 
 .. important::
 
-    You cannot export a recipe as an asset or a :code:`.tiff` file without a small computation quota (if you are a new user, see :doc:`../setup/resource`).
+    You cannot export a recipe as an asset or a :code:`.tif` file without a small computation quota. If you are a new user, see :doc:`../setup/resource`. When your SEPAL budget is not sufficient, the :btn:`<fa-solid fa-cloud-arrow-down>` button is disabled; hover over it to see why.
 
 Trigger the export task
 ^^^^^^^^^^^^^^^^^^^^^^^
 
-Select the :btn:`<fa-solid fa-cloud-arrow-down>` button to open the export dialogue. Here you can select the bands to retrieve and the scale at which you would like to save the slice. CCDC slices can be both exported to GEE and your SEPAL workspace.
-
-You can export this asset as a :code:`.tif` image to your SEPAL workspace or as an image in GEE.
+Select the :btn:`<fa-solid fa-cloud-arrow-down>` button to open the export dialogue. Here you can select the bands to retrieve and the scale at which you would like to save the slice.
 
 The scale parameter depends on the data selected and the level of detail you will need for further analysis. Landsat-based assets are usually created at 30 m. Sentinel-1 and Sentinel-2 can be at 10 m, but will need nine times more space as compared to 30 m resolution.
 
@@ -185,8 +183,45 @@ Users can also export the specific **Segment bands**. These bands are relative t
     :title: Exportation parameters of a CCDC slice
     :group: recipe-ccdc-slice
 
+Destination
+^^^^^^^^^^^
+
+A CCDC slice can be exported to a :guilabel:`Google Earth Engine asset`, :guilabel:`Google Drive` or your :guilabel:`SEPAL workspace`. For the settings of each destination, see the :doc:`Export destinations page <../feature/destination>`.
+
+Select :guilabel:`Retrieve` to start the export process.
+
 Exportation status
 ^^^^^^^^^^^^^^^^^^
 
 Follow the export in the **Tasks** tab (lower-left corner). For more information, see :doc:`../feature/tasks`.
+
+Access
+^^^^^^
+
+Once the export to the SEPAL workspace is complete, you can access the data in your SEPAL folders. By default, the data are stored in the :code:`downloads` folder using the following format:
+
+.. code-block::
+
+    .
+    └── downloads/
+        └── <recipe name>/
+            ├── <prefix>-<gee tile id>.tif
+            ├── <prefix>-<gee tile id>.tif
+            ├── ...
+            ├── <prefix>-<gee tile id>.tif
+            └── <prefix>.vrt
+
+.. note::
+
+    Understanding how images are stored in a CCDC slice is only required if you want to manually use them. The SEPAL applications are bound to this tiling system and can digest the information for you.
+
+The data are stored in a folder named after the recipe. Large images are too big to be exported as a single file, so they are divided into smaller tiles (:code:`.tif` files), which are brought back together by a :code:`<prefix>.vrt` file, where :code:`<prefix>` is the **Filename prefix** (by default, the recipe name).
+
+.. tip::
+
+    The full folder, with all its files, is required to read the :code:`.vrt` file.
+
+.. important::
+
+    Now that you have exported the CCDC slice to your SEPAL workspace, it can be downloaded to your computer using `file exchange options <../setup/filezilla.html>`__ or used in other SEPAL workflows.
 

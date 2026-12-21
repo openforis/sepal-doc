@@ -385,7 +385,7 @@ Export
 
 .. important::
 
-    You cannot export a recipe as an asset or a :code:`.tiff` file without a small computation quota (if you are a new user, see :doc:`../setup/resource`).
+    You cannot export a recipe as an asset or a :code:`.tif` file without a small computation quota. If you are a new user, see :doc:`../setup/resource`. When your SEPAL budget is not sufficient, the :btn:`<fa-solid fa-cloud-arrow-down>` button is disabled; hover over it to see why.
 
 Initiate the export task
 ^^^^^^^^^^^^^^^^^^^^^^^^
@@ -405,6 +405,13 @@ The scale parameter depends on the data selected and the level of detail you wil
     :title: Export CCDC asset – reduced band selection
     :width: 49%
     :group: ccdc-asset-recipe
+
+Destination
+^^^^^^^^^^^
+
+A CCDC recipe can only be exported to a :guilabel:`Google Earth Engine asset`, so the **Destination** field is not displayed. By default, it is exported as an :guilabel:`Image collection` with tiles of 0.5 degrees. For the settings of the asset, see the :doc:`Export destinations page <../feature/destination>`.
+
+Select :guilabel:`Retrieve` to start the export process.
 
 Exportation status
 ^^^^^^^^^^^^^^^^^^
