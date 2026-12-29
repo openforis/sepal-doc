@@ -112,10 +112,23 @@ The next step is to make sure SEPAL is connected to the same email address that 
 
 Note: If you are already connected to a Google account with access to NICFI–Planet Basemaps in GEE, you can skip this step.
 
-.. figure:: ../_images/setup/gee/user_interface_connected.png
-    :alt: SEPAL and GEE connected
-    :align: center
-    :width: 50%
+.. only:: not latex
+
+    .. thumbnail:: ../_images/setup/gee/user_interface_connected.png
+        :title: SEPAL and GEE connected
+        :alt: SEPAL and GEE connected
+        :align: center
+        :width: 50%
+        :group: setup_nicfi
+
+.. only:: latex
+
+    .. The thumbnail directive ignores width in LaTeX.
+
+    .. figure:: ../_images/setup/gee/user_interface_connected.png
+        :alt: SEPAL and GEE connected
+        :align: center
+        :width: 50%
 
 If you are either not connected to your Google account or connected via a different email address that does not have access to NICFI–Planet Basemaps, select **Google account** and choose the email address that has access to NICFI–Planet Basemaps in GEE.
 

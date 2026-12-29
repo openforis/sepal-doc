@@ -107,17 +107,19 @@ Sign up for GEE
 
 If you already have a Google email address, sign up for a GEE account by going to https://earthengine.google.com/new_signup.
 
-.. image:: ../_images/setup/register/gee_landing.png
-   :alt: Request access to GEE
-   :align: center
+.. thumbnail:: ../_images/setup/register/gee_landing.png
+    :title: Request access to GEE
+    :alt: Request access to GEE
+    :align: center
 
 If you don't have a Google email address, sign up by going to http://mail.google.com/mail/sign-up.
 
 Once you have a GEE account, access the interface by going to https://code.earthengine.google.com.
 
-.. image:: ../_images/setup/register/gee_code.png
-   :alt: GEE code editor
-   :align: center
+.. thumbnail:: ../_images/setup/register/gee_code.png
+    :title: GEE code editor
+    :alt: GEE code editor
+    :align: center
 
 .. tip::
 
@@ -141,9 +143,10 @@ To create a new account:
 4.  Complete the form and select **Register**.
 5.  Log in with your email address and password.
 
-.. image:: ../_images/setup/register/ceo_landing.png
-   :alt: CEO landing page
-   :align: center
+.. thumbnail:: ../_images/setup/register/ceo_landing.png
+    :title: CEO landing page
+    :alt: CEO landing page
+    :align: center
 
 .. tip::
 
