@@ -29,7 +29,9 @@ Select **Download** to download a selected file to your computer.
 
     **Download** is only available when you select a single file (note: folders cannot be downloaded).
 
-.. image:: ../_images/setup/filezilla/jupyter-notebook-dashboard.png
+.. thumbnail:: ../_images/setup/filezilla/jupyter-notebook-dashboard.png
+    :title: Jupyter Notebook dashboard
+    :alt: The Files tab shows the file tree and the Upload button in the upper right.
 
 Jupyterlab
 ^^^^^^^^^^
@@ -57,7 +59,9 @@ In the SEPAL interface **Dashboard**, open a new **RStudio app**.
 
 Use the **File menu** (in red in the yellow image below) to access files and directories on your system, which can be opened, created, deleted, renamed and copied.
 
-.. image:: ../_images/setup/filezilla/rstudio_dashboard.png
+.. thumbnail:: ../_images/setup/filezilla/rstudio_dashboard.png
+    :title: RStudio Files pane
+    :alt: The Files pane is outlined in red, with Upload next to New Folder.
 
 Upload files from your computer by selecting **Upload** in the upper left of the red rectangle.
 
@@ -68,7 +72,9 @@ In the SEPAL **File explorer**, youcan access files and directories on your syst
 
 After selecting a single file, select **Download** to download the file to your local folder.
 
-.. image:: ../_images/setup/filezilla/sepal_file_manager.png
+.. thumbnail:: ../_images/setup/filezilla/sepal_file_manager.png
+    :title: SEPAL file explorer
+    :alt: A file is selected and the Download button is in the upper-right toolbar.
 
 .. note::
 
@@ -124,7 +130,10 @@ On your first connection, FileZilla® shows an **Unknown host key** window with 
 
 To connect without your password, register an SSH key (see :doc:`ssh_keys`), set **Logon Type** to **Key file** and select your private key.
 
-.. image:: ../_images/setup/filezilla/register_new_site.png
+.. thumbnail:: ../_images/setup/filezilla/register_new_site.png
+    :title: SEPAL connection settings in FileZilla
+    :width: 460
+    :alt: FileZilla Site Manager configured to connect to SEPAL via SFTP on port 443.
 
 By selecting **Connect**, your SEPAL drive will appear in the right pane.
 
@@ -147,7 +156,10 @@ You can easily navigate either of the trees and lists by clicking around, like y
 
 In the lower section of the window, the **Transfer queue** (**6**) lists the status of to-be-tranferred or already transferred files.
 
-.. image:: ../_images/setup/filezilla/filezilla_panel.png
+.. thumbnail:: ../_images/setup/filezilla/filezilla_panel.png
+    :title: FileZilla window layout
+    :width: 473
+    :alt: Local files are on the left, remote files on the right and the transfer queue below.
 
 .. seealso::
 
